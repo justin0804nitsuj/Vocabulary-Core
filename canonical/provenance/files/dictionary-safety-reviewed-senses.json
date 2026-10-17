@@ -1,0 +1,35 @@
+[
+  {
+    "wordId": "cell-1136",
+    "word": "cell",
+    "level": 2,
+    "senseId": "cell%1:03:00::",
+    "englishDefinition": "(biology) the basic structural and functional unit of all organisms; they may exist as independent units of life (as in monads) or may form colonies or tissues as in higher plants and animals",
+    "meaningZhTW": "細胞",
+    "status": "ai_reviewed",
+    "reviewDecision": "AI_REVIEWED",
+    "reviewReason": "B0 source inspection: biological structural unit, not the generic word-wide gloss 單元. Human approval is not asserted."
+  },
+  {
+    "wordId": "cell-1136",
+    "word": "cell",
+    "level": 2,
+    "senseId": "cell%1:06:00::",
+    "englishDefinition": "a device that delivers an electric current as the result of a chemical reaction",
+    "meaningZhTW": "電池",
+    "status": "ai_reviewed",
+    "reviewDecision": "AI_REVIEWED",
+    "reviewReason": "B0 source inspection: electrochemical cell. The existing priority list already places this sense in Primary."
+  },
+  {
+    "wordId": "cell-1136",
+    "word": "cell",
+    "level": 2,
+    "senseId": "cell%1:06:01::",
+    "englishDefinition": "a room where a prisoner is kept",
+    "meaningZhTW": "牢房",
+    "status": "ai_reviewed",
+    "reviewDecision": "AI_REVIEWED",
+    "reviewReason": "B0 source inspection: prison room. Missing from the stale L2 translation snapshot; formatter correctly skipped its empty translation."
+  }
+]

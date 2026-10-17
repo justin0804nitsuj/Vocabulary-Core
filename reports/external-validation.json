@@ -1,0 +1,45 @@
+{
+  "result": "PASS",
+  "vocabularyVersion": "0.1.0",
+  "independentBuild": true,
+  "stableIdentity": "PASS",
+  "words": 6012,
+  "uniqueRawSenses": 28540,
+  "relationships": 28562,
+  "translations": 28562,
+  "primaryLearnerDefinitions": 8552,
+  "secondaryLearnerDefinitions": 10504,
+  "deterministic": {
+    "dictionaryHash": "PASS",
+    "vocabappPayloadHash": "PASS",
+    "knowledgeKingPayloadHash": "PASS",
+    "bytesExceptManifest": "PASS",
+    "sourceRevision": "PASS",
+    "differentGeneratedAtTested": true,
+    "comparedExportFiles": 13
+  },
+  "hashes": {
+    "dictionaryHash": "ed32ab43f43db695708150e28f4c1940107e132a2cbaf7de21628029521bf4d7",
+    "vocabAppPayloadHash": "451cd375cc81bc09fc994e96934e2da32a753585fd9eadcd13aa10742cbbbe62",
+    "knowledgeKingPayloadHash": "d989b1f858e4808f8eb597278ffbb6b309bce15a4c5245c18f2fc76541e5de0e"
+  },
+  "sourceRevision": {
+    "schemaVersion": "external-source-revision-1",
+    "kind": "content-addressed",
+    "revision": "sha256:c1faff4fadc8d551ba32b9388d4f1f47f01e0f8c379c9f9ce2c6e9f032bd8b8f",
+    "scope": "canonical bytes, LF-normalized src/scripts, package/lock and frozen Phase C baseline",
+    "phaseCCheckpoint": "62fb222d219fccf7df9c961a543465c28521bdc8"
+  },
+  "canonicalAndCompiledParity": {
+    "words": 6012,
+    "rawOccurrences": 28562
+  },
+  "offlineStandaloneCopy": {
+    "result": "PASS",
+    "noAppFilesCopied": true,
+    "dependenciesInstalled": false,
+    "offlineBuildAndBothExportImports": "PASS"
+  },
+  "runtimeExternalImports": 0,
+  "knowledgeKingCompatibilityVerified": false
+}

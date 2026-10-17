@@ -1,0 +1,30 @@
+{
+  "result": "PASS",
+  "canonicalFilesByteExact": 14,
+  "runtimeSourceFilesLFExact": 6,
+  "exportFilesByteExactExceptManifest": 13,
+  "words": 6012,
+  "uniqueRawSenses": 28540,
+  "rawOccurrences": 28562,
+  "relationships": 28562,
+  "translations": 28562,
+  "learnerPriorityRecords": 6012,
+  "primaryLearnerDefinitions": 8552,
+  "secondaryLearnerDefinitions": 10504,
+  "identityMismatch": 0,
+  "textMismatch": 0,
+  "statusMismatch": 0,
+  "orderMismatch": 0,
+  "hashMismatch": 0,
+  "hashes": {
+    "dictionaryHash": "ed32ab43f43db695708150e28f4c1940107e132a2cbaf7de21628029521bf4d7",
+    "vocabAppPayloadHash": "451cd375cc81bc09fc994e96934e2da32a753585fd9eadcd13aa10742cbbbe62",
+    "knowledgeKingPayloadHash": "d989b1f858e4808f8eb597278ffbb6b309bce15a4c5245c18f2fc76541e5de0e"
+  },
+  "vocabularyVersion": "0.1.0",
+  "frozenPayloadVersion": "0.0.0-candidate.ed32ab43f43d",
+  "manifestDifferences": "Only external release-envelope metadata; all payload bytes and canonical contents match Phase C.",
+  "noAppFilesOrMigrationAdaptersCopied": true,
+  "knowledgeKingContractStillProvisional": true,
+  "distCommitPolicy": "Generated dist is ignored; canonical/provenance source is committed and regenerates deterministically offline."
+}

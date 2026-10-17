@@ -1,0 +1,88 @@
+﻿groupId,word,wordId,level,partOfSpeech,currentMeaningZhTW,senseId,englishDefinition,suggestedMeaningZhTW,finalMeaningZhTW,decision,reviewStatus,reviewerNotes
+nose-31,nose,nose-589,1,noun,鼻子,nose%1:08:00::,the organ of smell and entrance to the respiratory tract; the prominent part of the face of man or other mammals,鼻子,鼻子,APPROVE,APPROVED,校訂建議（待使用者核准）：嗅覺器官；與飛機或工具的前端義分開。
+nose-31,nose,nose-589,1,noun,鼻子,nose%1:06:00::,a front that resembles a human nose (especially the front of an aircraft),（飛機/車輛）鼻尖；前端,機鼻；（飛機等的）前端,REVISE,APPROVED,校訂建議（待使用者核准）：英文特指外形像鼻子的前端，尤其是飛機的機鼻。
+nose-31,nose,nose-589,1,noun,鼻子,nose%1:06:02::,the front or forward projection of a tool or weapon,嗅覺；敏銳嗅覺,（工具或武器的）前端；凸出部,REVISE,APPROVED,校訂建議（待使用者核准）：英文指工具或武器向前伸出的部位，並非「嗅覺」。
+nurse-32,nurse,nurse-596,1,verb,護士,nurse%2:29:00::,"try to cure by special care of treatment, of an illness or injury",護理；照料（病患）,悉心護理（疾病或傷勢）,REVISE,APPROVED,校訂建議（待使用者核准）：英文指透過特別照護來治療傷病。
+nurse-32,nurse,nurse-596,1,verb,護士,nurse%2:37:00::,"maintain (a theory, thoughts, or feelings)",餵奶；哺乳,心懷；長久抱持（想法或情感）,REVISE,APPROVED,校訂建議（待使用者核准）：英文指維持某種想法或感情，不是哺乳。
+nurse-32,nurse,nurse-596,1,verb,護士,nurse%2:41:00::,serve as a nurse; care for sick or handicapped people,懷有；抱持（情緒/想法）,擔任護理師；照護病患,REVISE,APPROVED,校訂建議（待使用者核准）：英文指從事護理工作，與針對傷病的悉心照護有語意側重差異。
+on-33,on,on-606,1,adverb,在...之上,on%4:02:00::,with a forward motion,向前；繼續地,向前；往前,REVISE,APPROVED,校訂建議（待使用者核准）：英文指向前移動；不等同表示持續的副詞用法。
+on-33,on,on-606,1,adverb,在...之上,on%4:02:01::,indicates continuity or persistence or concentration,穿上；戴上,持續地；不停地,REVISE,APPROVED,校訂建議（待使用者核准）：英文表示連續、堅持或持續專注，不是穿戴。
+on-33,on,on-606,1,adverb,在...之上,on%4:02:02::,in a state required for something to function or be effective,進行中；開著,開著；運作中,REVISE,APPROVED,校訂建議（待使用者核准）：表示設備處於可運作或有效狀態。
+open-34,open,open-610,1,adjective,公開,open%3:00:01::,affording unobstructed entrance and exit; not shut or closed,開著的；敞開的,開著的；敞開的,APPROVE,APPROVED,校訂建議（待使用者核准）：指門口等未關閉，可進出。
+open-34,open,open-610,1,adjective,公開,open%3:00:02::,affording free passage or access,開放的；公開的,可通行的；可進入的,REVISE,APPROVED,校訂建議（待使用者核准）：強調可自由通行或進入，與單純「未關閉」的形態不同。
+open-34,open,open-610,1,adjective,公開,open%5:00:00:unprotected:00,with no protection or shield,露天的；無遮蔽的,無遮蔽的；未受保護的,REVISE,APPROVED,校訂建議（待使用者核准）：強調缺乏遮蔽或防護，不限定「露天」。
+order-35,order,order-613,1,noun,次序,order%1:10:03::,"(often plural) a command given by a superior (e.g., a military or law enforcement officer) that must be obeyed",命令；指示,命令；指示,APPROVE,APPROVED,校訂建議（待使用者核准）：上級要求遵守的命令，可能以複數 orders 出現。
+order-35,order,order-613,1,noun,次序,order%1:07:01::,a degree in a continuum of size or quantity,順序；秩序,數量級；程度,REVISE,APPROVED,校訂建議（待使用者核准）：英文指大小或數量連續範圍中的級別，不是排列順序。
+order-35,order,order-613,1,noun,次序,order%1:26:00::,established customary state (especially of society),訂單；訂購品,社會秩序；既定秩序,REVISE,APPROVED,校訂建議（待使用者核准）：英文指已確立的慣常社會狀態，不是訂單。
+pass-36,pass,pass-630,1,noun,經過,pass%1:04:04::,(baseball) an advance to first base by a batter who receives four balls,通行證；入場券,四壞球保送,REVISE,APPROVED,校訂建議（待使用者核准）：棒球打者得到四個壞球而被保送上一壘。
+pass-36,pass,pass-630,1,noun,經過,pass%1:28:00::,(military) a written leave of absence,（體育）傳球,（軍人）休假證；准假證,REVISE,APPROVED,校訂建議（待使用者核准）：英文指軍方核發的書面准假證明，不是體育傳球。
+pass-36,pass,pass-630,1,noun,經過,pass%1:04:02::,(American football) a play that involves one player throwing the ball to a teammate,山口；關隘,（美式足球）傳球進攻,REVISE,APPROVED,校訂建議（待使用者核准）：英文指以傳球方式展開的美式足球進攻，不是山口。
+pay(ment)-37,pay(ment),pay(ment)-632,1,verb,付錢,pay%2:40:00::,"give money, usually in exchange for goods or services",付款；支付,付款；支付,APPROVE,APPROVED,校訂建議（待使用者核准）：以金錢換取商品或服務。
+pay(ment)-37,pay(ment),pay(ment)-632,1,verb,付錢,pay%2:32:00::,"convey, as of a compliment, regards, attention, etc.; bestow",付代價；得到報應,致以；給予（敬意、稱讚等）,REVISE,APPROVED,校訂建議（待使用者核准）：例如 pay a compliment / pay attention；不是付出代價。
+pay(ment)-37,pay(ment),pay(ment)-632,1,verb,付錢,pay%2:40:04::,cancel or discharge a debt,給付（薪資/利息）,償還；清償（債務）,REVISE,APPROVED,校訂建議（待使用者核准）：英文特指還清債務，不是泛指支付薪資或利息。
+plant-38,plant,plant-653,1,noun,植物,plant%1:06:01::,buildings for carrying on industrial labor,植物；草木,工廠；廠房,REVISE,APPROVED,校訂建議（待使用者核准）：英文是從事工業生產的建築設施，不是生物植物。
+plant-38,plant,plant-653,1,noun,植物,plant%1:03:00::,(botany) a living organism lacking the power of locomotion,工廠；發電廠,植物,REVISE,APPROVED,校訂建議（待使用者核准）：英文是植物學意義的生物，原始建議與工廠義對調。
+plant-38,plant,plant-653,1,noun,植物,plant%1:18:00::,an actor situated in the audience whose acting is rehearsed but seems spontaneous to the audience,臥底；內應,安插在觀眾席的演員；暗樁,REVISE,APPROVED,校訂建議（待使用者核准）：英文指預先安排、假裝自然反應的觀眾席演員，不一定是臥底。
+pool-39,pool,pool-665,1,verb,池,pool%2:40:00::,combine into a common fund,共用；共籌（資金/資源）,集資；合併（資金或資源）,REVISE,APPROVED,校訂建議（待使用者核准）：英文指匯集為共同基金；可泛指集中資源。
+pool-39,pool,pool-665,1,verb,池,pool%2:33:00::,join or form a pool of people,打撞球,集結人員；組成人力庫,REVISE,APPROVED,校訂建議（待使用者核准）：英文指集合或組成一群人，並非打撞球。
+pot-40,pot,pot-670,1,noun,盆,pot%1:06:00::,metal or earthenware cooking vessel that is usually round and deep; often has a handle and lid,鍋子；深鍋,鍋子；深鍋,APPROVE,APPROVED,校訂建議（待使用者核准）：烹煮用的深鍋。
+pot-40,pot,pot-670,1,noun,盆,pot%1:06:01::,a plumbing fixture for defecation and urination,花盆；陶罐,馬桶；便器,REVISE,APPROVED,校訂建議（待使用者核准）：英文指供排便、排尿的衛浴設備，不是花盆。
+pot-40,pot,pot-670,1,noun,盆,pot%1:23:00::,the quantity contained in a pot,一鍋的量,一鍋的量,APPROVE,APPROVED,校訂建議（待使用者核准）：指鍋內所盛裝的數量。
+practice-41,practice,practice-673,1,noun,實踐,practice%1:04:00::,a customary way of operation or behavior,練習；訓練,慣例；慣常做法,REVISE,APPROVED,校訂建議（待使用者核准）：英文指慣常的行為或運作方式，不是反覆練習。
+practice-41,practice,practice-673,1,noun,實踐,practice%1:04:02::,systematic training by multiple repetitions,慣例；習慣作法,練習；反覆訓練,REVISE,APPROVED,校訂建議（待使用者核准）：英文指藉多次重複進行系統性訓練。
+practice-41,practice,practice-673,1,noun,實踐,practice%1:04:04::,translating an idea into action,（醫師/律師等）執業；診所,實踐；付諸實行,REVISE,APPROVED,校訂建議（待使用者核准）：將想法化為行動，並非此 sense 的專業執業義。
+pull-42,pull,pull-683,1,verb,拉,pull%2:35:00::,cause to move by pulling,拉；拖；拔,拉；拖,REVISE,APPROVED,校訂建議（待使用者核准）：以拉力使物體移動；不必將所有不同動作硬寫在同一項。
+pull-42,pull,pull-683,1,verb,拉,pull%2:35:02::,direct toward itself or oneself by means of some psychological power or physical attributes,划（船桨）,吸引；引起（注意或興趣）,REVISE,APPROVED,校訂建議（待使用者核准）：靠心理或物理特性吸引對象，不是划槳。
+pull-42,pull,pull-683,1,verb,拉,pull%2:38:01::,move into a certain direction,拉傷；扭傷（肌肉）,朝某方向移動；駛向,REVISE,APPROVED,校訂建議（待使用者核准）：英文指向特定方向移動，例如車輛駛近，不是拉傷。
+pull-43,pull,pull-683,1,noun,拉,pull%1:04:00::,the act of pulling; applying force to move something toward or with you,拉；拖（動作）,拉；拖（動作）,APPROVE,APPROVED,校訂建議（待使用者核准）：施力將物體拉近或帶動的行為。
+pull-43,pull,pull-683,1,noun,拉,pull%1:19:00::,the force used in pulling,吸引力；拉力,拉力；牽引力,REVISE,APPROVED,校訂建議（待使用者核准）：物理上的拉動力量，不專指吸引力。
+pull-43,pull,pull-683,1,noun,拉,pull%1:07:00::,special advantage or influence,影響力；勢力（口語）,影響力；門路,REVISE,APPROVED,校訂建議（待使用者核准）：口語中指特殊影響力或有利關係。
+race-44,race,race-693,1,verb,種族,race%2:38:00::,move hurridly,競速；比賽跑步/賽車,飛奔；疾馳,REVISE,APPROVED,校訂建議（待使用者核准）：英文指快速移動，不一定在參加競賽。
+race-44,race,race-693,1,verb,種族,race%2:33:00::,compete in a race,疾馳；飛奔,賽跑；競速,REVISE,APPROVED,校訂建議（待使用者核准）：英文指實際參加競賽；原建議和上一項對調。
+race-44,race,race-693,1,verb,種族,race%2:41:03::,"to work as fast as possible towards a goal, sometimes in competition with others",（心臟/引擎）劇烈跳動；急速運轉,爭分奪秒；全速朝目標努力,REVISE,APPROVED,校訂建議（待使用者核准）：快速朝目標工作，可能與他人競爭，不是心臟或引擎跳動。
+raise-45,raise,raise-698,1,noun,上升,raise%1:07:00::,the amount a salary is increased,加薪,加薪；加薪幅度,REVISE,APPROVED,校訂建議（待使用者核准）：英文指薪資增加的額度。
+raise-45,raise,raise-698,1,noun,上升,raise%1:17:00::,an upward slope or grade (as in a road),斜坡；高地,上坡；坡度,REVISE,APPROVED,校訂建議（待使用者核准）：英文指道路等向上的斜坡或坡度，不一定是高地。
+raise-45,raise,raise-698,1,noun,上升,raise%1:04:01::,increasing the size of a bet (as in poker),舉起；抬高（動作）,加注；提高賭注,REVISE,APPROVED,校訂建議（待使用者核准）：英文是撲克牌遊戲中增加下注金額的動作。
+reach-46,reach,reach-699,1,verb,伸出,reach%2:38:01::,"reach a destination, either real or abstract",到達；抵達,到達；抵達,APPROVE,APPROVED,校訂建議（待使用者核准）：抵達實際或抽象的目的地。
+reach-46,reach,reach-699,1,verb,伸出,reach%2:38:00::,"reach a point in time, or a certain state or level",伸出（手）觸及,達到（某時間、狀態或程度）,REVISE,APPROVED,校訂建議（待使用者核准）：英文指時間、狀態或程度的到達，不是伸出手。
+reach-46,reach,reach-699,1,verb,伸出,reach%2:35:00::,move forward or upward in order to touch; also in a metaphorical sense,伸手拿取,伸手觸及；伸向,REVISE,APPROVED,校訂建議（待使用者核准）：向前或向上伸出以碰觸，也可作比喻。
+report-47,report,report-709,1,noun,報告,report%1:10:03::,a written document describing the findings of some individual or group,報告；報導,書面報告；調查報告,REVISE,APPROVED,校訂建議（待使用者核准）：個人或團體研究發現的書面文件。
+report-47,report,report-709,1,noun,報告,report%1:10:01::,the act of informing by verbal report,傳聞；風聲,口頭報告；口頭通報,REVISE,APPROVED,校訂建議（待使用者核准）：英文指口頭告知的行為，並非傳聞。
+report-47,report,report-709,1,noun,報告,report%1:10:00::,a short account of the news,爆裂聲；槍炮聲,簡短新聞報導；消息簡報,REVISE,APPROVED,校訂建議（待使用者核准）：英文指簡短的新聞敘述，並非槍炮爆裂聲。
+right-48,right,right-716,1,adjective,右邊；正確的；權利,right%3:00:00::,being or located on or directed toward the side of the body to the east when facing north,右邊的；右側的,右邊的；右側的,APPROVE,APPROVED,校訂建議（待使用者核准）：以面朝北方時身體東側為右的方向。
+right-48,right,right-716,1,adjective,右邊；正確的；權利,right%3:00:02::,free from error; especially conforming to fact or truth,正確的；對的,正確的；無誤的,APPROVE,APPROVED,校訂建議（待使用者核准）：符合事實或真相。
+right-48,right,right-716,1,adjective,右邊；正確的；權利,right%5:00:01:proper:00,socially right or correct,適當的；合適的,得體的；合乎禮節的,REVISE,APPROVED,校訂建議（待使用者核准）：英文指符合社會禮儀或行為規範。
+rise-49,rise,rise-718,1,noun,上升,rise%1:11:00::,a growth in strength or number or importance,上升；增加,增長；提升（力量、數量或重要性）,REVISE,APPROVED,校訂建議（待使用者核准）：抽象或數量上的增長，不是空間位置的上升。
+rise-49,rise,rise-718,1,noun,上升,rise%1:04:00::,the act of changing location in an upward direction,興起；崛起,上升；升起（動作）,REVISE,APPROVED,校訂建議（待使用者核准）：實際向上移動的動作，與勢力／數量增長分開。
+rise-49,rise,rise-718,1,noun,上升,rise%1:17:00::,an upward slope or grade (as in a road),上坡；小丘,上坡；坡度,REVISE,APPROVED,校訂建議（待使用者核准）：地形或道路向上傾斜的部分，不一定是小丘。
+rise-50,rise,rise-718,1,verb,上升,rise%2:38:00::,move upward,升起；起立,上升；升起,REVISE,APPROVED,校訂建議（待使用者核准）：英文指向上移動；不含「站起來」的專指義。
+rise-50,rise,rise-718,1,verb,上升,rise%2:30:00::,increase in value or to a higher point,（數量/物價）上漲；增加,上漲；增加（數值或程度）,REVISE,APPROVED,校訂建議（待使用者核准）：英文指數值或程度上升。
+rise-50,rise,rise-718,1,verb,上升,rise%2:38:05::,rise to one's feet,（太陽/月亮）升起,站起來；起身,REVISE,APPROVED,校訂建議（待使用者核准）：英文是 rise to one's feet，並非日月升起。
+roll-51,roll,roll-723,1,noun,卷,roll%1:11:02::,rotary motion of an object around its own axis,滾動；翻滾,滾動；繞軸旋轉,REVISE,APPROVED,校訂建議（待使用者核准）：物體繞本身軸線的旋轉。
+roll-51,roll,roll-723,1,noun,卷,roll%1:10:00::,a list of names,名冊；名單,名冊；名單,APPROVE,APPROVED,校訂建議（待使用者核准）：例如點名冊、成員名單。
+roll-51,roll,roll-723,1,noun,卷,roll%1:11:01::,a long heavy sea wave as it advances towards the shore,小麵包卷,湧向岸邊的巨浪；滾滾波浪,REVISE,APPROVED,校訂建議（待使用者核准）：英文指向海岸推進的大浪，不是小麵包。
+round-52,round,round-728,1,noun,圓,round%1:06:01::,a charge of ammunition for a single shot,圓（義項 1）,一發（彈藥）；一發子彈,REVISE,APPROVED,校訂建議（待使用者核准）：英文指供單次射擊的一份彈藥。
+round-52,round,round-728,1,noun,圓,round%1:28:01::,an interval during which a recurring sequence of events occurs,圓（義項 2）,一輪；一回合（週期）,REVISE,APPROVED,校訂建議（待使用者核准）：英文指一連串重複事件的一個週期。
+round-52,round,round-728,1,noun,圓,round%1:15:00::,a regular route for a sentry or policeman,圓（義項 3）,巡邏路線；巡邏區,REVISE,APPROVED,校訂建議（待使用者核准）：英文指警察或哨兵固定巡查的路線。
+service-53,service,service-754,1,noun,服務,service%1:04:08::,work done by one person or group that benefits another,服務（義項 1）,服務；協助,KEEP_MERGED,APPROVED,校訂建議（待使用者核准）：提供有益他人的服務性工作；與下一項在一般學習層級屬同一服務概念。
+service-53,service,service-754,1,noun,服務,service%1:04:00::,"an act of help or assistance; something (such as a tool, software or system) used to render said help or assistance",服務（義項 2）,服務；協助,KEEP_MERGED,APPROVED,校訂建議（待使用者核准）：提供幫助或支援，也可指用於支援的工具；一般服務義與上一項保留合併。
+service-53,service,service-754,1,noun,服務,service%1:04:01::,the act of public worship following prescribed rules,服務（義項 3）,宗教禮拜；禮拜儀式,REVISE,APPROVED,校訂建議（待使用者核准）：英文特指按照宗教規範舉行的公共禮拜。
+share-54,share,share-760,1,noun,部分,share%1:21:00::,assets belonging to or due to or contributed by an individual person or group,部分（義項 1）,份額；分得的部分,KEEP_MERGED,APPROVED,校訂建議（待使用者核准）：個人或團體應有、出資或分得的資產份額；與一般分得份額義合併。
+share-54,share,share-760,1,noun,部分,share%1:21:01::,any of the equal portions into which the capital stock of a corporation is divided and ownership of which is evidenced by a stock certificate,部分（義項 2）,股份；股票,REVISE,APPROVED,校訂建議（待使用者核准）：公司股本等分的一份，具股票持有意義。
+share-54,share,share-760,1,noun,部分,share%1:04:00::,the allotment of some amount by dividing something,部分（義項 3）,份額；分得的部分,KEEP_MERGED,APPROVED,校訂建議（待使用者核准）：分配所得的部分；與應有份額在一般學習層級屬同一概念。
+sick-55,sick,sick-774,1,adjective,病人,sick%3:00:01::,affected by an impairment of normal physical or mental function,生病的；不適的,生病的；身體不適的,REVISE,APPROVED,校訂建議（待使用者核准）：指正常身心功能受到疾病或障礙影響，與「想吐」的特定感受分開。
+sick-55,sick,sick-774,1,adjective,病人,sick%5:00:02:ill:01,feeling nausea; feeling about to vomit,噁心的；想吐的,想吐的；噁心的,REVISE,APPROVED,校訂建議（待使用者核准）：英文特指噁心欲吐。
+sick-55,sick,sick-774,1,adjective,病人,sick%5:00:00:insane:00,affected with madness or insanity,（口語）變態的；病態的,精神失常的；精神錯亂的（舊式用法）,REVISE,APPROVED,校訂建議（待使用者核准）：英文指精神失常，不能譯成「變態」；此用法可能帶貶義。
+sight-56,sight,sight-776,1,verb,景觀,sight%2:39:00::,catch sight of; to perceive with the eyes,看見；目擊,看見；發現,REVISE,APPROVED,校訂建議（待使用者核准）：英文指用眼睛發現或看到。
+sight-56,sight,sight-776,1,verb,景觀,sight%2:39:03::,take aim by looking through the sights of a gun (or other device),瞄準；用瞄準器觀察,（透過瞄準器）瞄準,REVISE,APPROVED,校訂建議（待使用者核准）：英文指透過槍械或其他設備瞄準器取準。
+soldier-57,soldier,soldier-800,1,noun,軍人,soldier%1:18:00::,an enlisted man or woman who serves in an army,士兵；軍人,士兵；軍人,APPROVE,APPROVED,校訂建議（待使用者核准）：軍隊服役的人員。
+soldier-57,soldier,soldier-800,1,noun,軍人,soldier%1:05:00::,a wingless sterile ant or termite having a large head and powerful jaws adapted for defending the colony,兵蟻；兵蜂,兵蟻；兵白蟻,REVISE,APPROVED,校訂建議（待使用者核准）：昆蟲學中防禦蟻巢／白蟻群的無翅兵型個體，不是兵蜂。
+south-58,south,south-813,1,noun,南方,south%1:24:00::,the cardinal compass point that is at 180 degrees,南方（義項 1）,正南；南方（方位）,KEEP_MERGED,APPROVED,校訂建議（待使用者核准）：指指南針 180 度正南方向；與下方方位詞義合併。
+south-58,south,south-813,1,noun,南方,south%1:15:02::,"a location in the southern part of a country, region, or city",南方（義項 2）,南部；南方地區,REVISE,APPROVED,校訂建議（待使用者核准）：英文指國家、地區或城市南部的地理區域。
+south-58,south,south-813,1,noun,南方,south%1:24:02::,the direction corresponding to the southward cardinal compass point,南方（義項 3）,正南；南方（方位）,KEEP_MERGED,APPROVED,校訂建議（待使用者核准）：指朝南方位，與 compass point 屬同一基本方位概念。
+spring-59,spring,spring-819,1,verb,春天,spring%2:38:01::,move forward by leaps and bounds,春天（義項 1）,跳躍前進；躍進,REVISE,APPROVED,校訂建議（待使用者核准）：英文是連續跳躍向前移動，不是春天名詞。
+spring-59,spring,spring-819,1,verb,春天,spring%2:42:00::,develop into a distinctive entity,春天（義項 2）,產生；形成；發展成,REVISE,APPROVED,校訂建議（待使用者核准）：英文指逐漸發展成有特色的事物，非季節春天。
+spring-59,spring,spring-819,1,verb,春天,spring%2:38:00::,spring back; spring away from an impact,春天（義項 3）,彈回；彈開,REVISE,APPROVED,校訂建議（待使用者核准）：英文指受到撞擊後彈開或反彈。
+square-60,square,square-820,1,noun,正方形,square%1:25:00::,(geometry) a plane rectangle with four equal sides and four right angles; a four-sided regular polygon,正方形（義項 1）,正方形,REVISE,APPROVED,校訂建議（待使用者核准）：四邊等長、四角皆直角的平面圖形。
+square-60,square,square-820,1,noun,正方形,square%1:23:00::,the product of two equal terms,正方形（義項 2）,平方；平方值,REVISE,APPROVED,校訂建議（待使用者核准）：兩個相同數相乘的乘積，不是平面圖形。
+square-60,square,square-820,1,noun,正方形,square%1:15:00::,an open area at the meeting of two or more streets,正方形（義項 3）,廣場；街口廣場,REVISE,APPROVED,校訂建議（待使用者核准）：英文指兩條以上街道交會處的開放空間。

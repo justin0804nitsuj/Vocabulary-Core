@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "phase-c-export-baseline-1",
+  "phaseCCheckpoint": "62fb222d219fccf7df9c961a543465c28521bdc8",
+  "wordCount": 6012,
+  "dictionaryHash": "ed32ab43f43db695708150e28f4c1940107e132a2cbaf7de21628029521bf4d7",
+  "exports": {
+    "vocabapp": {
+      "schemaVersion": "vocabapp-candidate-2",
+      "payloadHash": "451cd375cc81bc09fc994e96934e2da32a753585fd9eadcd13aa10742cbbbe62"
+    },
+    "knowledge-king": {
+      "schemaVersion": "knowledge-king-provisional-1",
+      "payloadHash": "d989b1f858e4808f8eb597278ffbb6b309bce15a4c5245c18f2fc76541e5de0e",
+      "compatibilityVerified": false
+    }
+  },
+  "canonicalInputRevision": {
+    "gitCommit": "b451ad3dd1293a873a29bd0e95a080ce78739e57",
+    "inputContentHash": "9545a2bb317ad585a5d03c8148b4ac640746af3c77a716c55b013f827e58ac97",
+    "dirtyInputPaths": [
+      "src/data/wordDefinitionsZhTW_L4.js"
+    ],
+    "basis": "Verified working-tree runtime; includes existing dirty source snapshot, not an assertion of a clean HEAD."
+  }
+}

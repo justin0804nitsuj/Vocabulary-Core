@@ -1,0 +1,69 @@
+{
+  "coreTests": "PASS",
+  "validation": {
+    "words": 6012,
+    "uniqueRawSenses": 28540,
+    "rawSenseOccurrences": 28562,
+    "translations": 28562,
+    "primaryLearnerDefinitions": 8552,
+    "secondaryLearnerDefinitions": 10504,
+    "statusCounts": {
+      "verified": 313,
+      "ai_reviewed": 347,
+      "generated": 17396,
+      "fallback": 5,
+      "pending": 10501
+    },
+    "runtimePlaceholders": 0,
+    "verifiedCanonicalRecordCount": 0,
+    "claimedVerifiedCanonicalRecordCount": 120,
+    "identities": {
+      "schemaVersion": "b0-1",
+      "wordCount": 6012,
+      "sourceEdition": "2025",
+      "wordIdsHash": "65e738196d55dd11f388e2b5a90b16bd2fd98148c16c68992879b3d1db2aa136",
+      "senseRelationshipsHash": "ab358688478b82b2250e9b4c1508688ab3ffe2d765761d0cfd69e5122d1c3996"
+    }
+  },
+  "negativeTests": [
+    "review status spoof",
+    "auto override selection",
+    "pending human approval promotion",
+    "stable identity mutation",
+    "learner order mutation",
+    "generated review-label spoof",
+    "output mutation",
+    "caller input mutation"
+  ],
+  "sourceFiles": [
+    "exporters/knowledgeKing.js",
+    "exporters/vocabapp.js",
+    "exporters/vocabappRuntime.js",
+    "learnerDefinitions.js",
+    "resolveDefinitions.js",
+    "translationPolicy.js"
+  ],
+  "runtimeExternalImports": 0,
+  "deterministic": {
+    "dictionaryHash": "PASS",
+    "vocabAppPayload": "PASS",
+    "knowledgeKingPayload": "PASS",
+    "exportBytesExceptManifest": "PASS",
+    "generatedAtDeliberatelyDifferent": true,
+    "hashes": {
+      "dictionaryHash": "ed32ab43f43db695708150e28f4c1940107e132a2cbaf7de21628029521bf4d7",
+      "vocabAppPayloadHash": "451cd375cc81bc09fc994e96934e2da32a753585fd9eadcd13aa10742cbbbe62",
+      "knowledgeKingPayloadHash": "d989b1f858e4808f8eb597278ffbb6b309bce15a4c5245c18f2fc76541e5de0e"
+    },
+    "comparedExportFileCount": 13,
+    "compiledWordParity": 6012,
+    "compiledRawParity": 28562
+  },
+  "portable": {
+    "result": "PASS",
+    "noAppFilesCopied": true,
+    "dependenciesInstalled": false,
+    "offlineBuildAndBothExportImports": "PASS"
+  },
+  "knowledgeKingCompatibilityVerified": false
+}

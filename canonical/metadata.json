@@ -1,0 +1,426 @@
+{
+  "schemaVersion": "core-canonical-1",
+  "sourceRevision": {
+    "gitCommit": "b451ad3dd1293a873a29bd0e95a080ce78739e57",
+    "inputContentHash": "9545a2bb317ad585a5d03c8148b4ac640746af3c77a716c55b013f827e58ac97",
+    "dirtyInputPaths": [
+      "src/data/wordDefinitionsZhTW_L4.js"
+    ],
+    "basis": "Verified working-tree runtime; includes existing dirty source snapshot, not an assertion of a clean HEAD."
+  },
+  "dictionarySource": {
+    "name": "Open English WordNet",
+    "edition": "2025",
+    "url": "https://en-word.net/downloads",
+    "dataUrl": "https://en-word.net/downloads/english-wordnet-2025-json.zip",
+    "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "derivedFrom": "Princeton WordNet",
+    "derivedFromUrl": "https://wordnet.princeton.edu/"
+  },
+  "translationPolicyVersion": "b0-1",
+  "policySourceSha256LF": "1d94b1efc2daf9957d7dc93210f6712739ef1ac44036e44e6336862e11d0f717",
+  "metricsContract": {
+    "wordCount": 6012,
+    "runtimeRawSenseCount": 28562,
+    "verifiedRawSenseCount": 313,
+    "aiReviewedRawSenseCount": 347,
+    "reviewedSemanticCount": 658,
+    "reviewedTargetCount": 660,
+    "verifiedCanonicalRecordCount": 0,
+    "claimedVerifiedCanonicalRecordCount": 120,
+    "runtimeResolvedDefinitionCount": 18061,
+    "sourceOverrideCount": 1903,
+    "sourceAutoDifferentiatedCount": 1030,
+    "runtimeAuthoritativeAutoDifferentiatedCount": 0,
+    "pendingRawSenseCount": 10501,
+    "placeholderSourceCount": 574,
+    "placeholderRuntimeCount": 0
+  },
+  "metricsContractScope": "verifiedCanonicalRecordCount refers to contextual-approved-senses records only, NOT the count of verified records in this new normalized translations table.",
+  "defaultMeaningPolicy": "legacy-base-word-meaning-b05",
+  "knownQualityIssues": [
+    {
+      "wordId": "cookie-190",
+      "word": "cookie",
+      "level": 1,
+      "currentBaseMeaning": "餅幹",
+      "issueType": "TAIWAN_ORTHOGRAPHY_AND_SEMANTIC_MISMATCH",
+      "recommendedBaseMeaning": "餅乾",
+      "affectedSenseIds": [
+        "cookie%1:13:00::",
+        "cookie%1:18:00::",
+        "cookie%1:10:00::"
+      ],
+      "recommendedSenseTranslations": [
+        {
+          "senseId": "cookie%1:13:00::",
+          "meaningZhTW": "餅乾",
+          "englishDefinition": "any of various small flat sweet cakes",
+          "status": "needs_human_review"
+        },
+        {
+          "senseId": "cookie%1:18:00::",
+          "meaningZhTW": "牧場或營地的廚師",
+          "englishDefinition": "the cook on a ranch or at a camp",
+          "status": "needs_human_review"
+        },
+        {
+          "senseId": "cookie%1:10:00::",
+          "meaningZhTW": "Cookie；網站儲存在電腦的資料",
+          "englishDefinition": "a short line of text that a web site puts on your computer's hard drive when you access the web site",
+          "status": "needs_human_review"
+        }
+      ],
+      "sourceLayer": [
+        "7000vocs_四欄整理.csv",
+        "src/data/words.js",
+        "src/data/wordDefinitionsZhTW_L1.js"
+      ],
+      "status": "needs_human_review",
+      "canonicalCorrectionEntry": "Pending review; add exact (wordId, senseId) records to reports/dictionary-safety-reviewed-senses.json after review",
+      "explanation": "Proposal only; neither the base word table nor generated snapshots are auto-fixed.",
+      "references": [
+        "https://dict.mini.moe.edu.tw/SearchIndex/word_detail?wordID=D0000707"
+      ]
+    },
+    {
+      "wordId": "queen-687",
+      "word": "queen",
+      "level": 1,
+      "currentBaseMeaning": "王後",
+      "issueType": "TAIWAN_ORTHOGRAPHY_AND_SEMANTIC_MISMATCH",
+      "recommendedBaseMeaning": "女王；王后",
+      "affectedSenseIds": [
+        "queen%1:05:01::",
+        "queen%1:18:00::",
+        "queen%1:18:01::",
+        "queen%1:18:04::",
+        "queen%1:18:02::",
+        "queen%1:06:01::",
+        "queen%1:06:00::",
+        "queen%1:05:02::",
+        "queen%1:05:03::",
+        "queen%1:18:05::"
+      ],
+      "recommendedSenseTranslations": [
+        {
+          "senseId": "queen%1:05:01::",
+          "meaningZhTW": "蜂后；蟻后等群居昆蟲的繁殖雌體",
+          "englishDefinition": "the only fertile female in a colony of social insects such as bees and ants and termites; its function is to lay eggs",
+          "status": "needs_human_review"
+        },
+        {
+          "senseId": "queen%1:18:00::",
+          "meaningZhTW": "女王",
+          "englishDefinition": "a female sovereign ruler",
+          "status": "needs_human_review"
+        },
+        {
+          "senseId": "queen%1:18:01::",
+          "meaningZhTW": "王后",
+          "englishDefinition": "the wife or widow of a king",
+          "status": "needs_human_review"
+        },
+        {
+          "senseId": "queen%1:18:04::",
+          "meaningZhTW": "翹楚；女王（比喻）",
+          "englishDefinition": "something personified as a woman who is considered the best or most important of her kind",
+          "status": "needs_human_review"
+        },
+        {
+          "senseId": "queen%1:18:02::",
+          "meaningZhTW": "針對同性戀男性的貶稱（建議排除一般測驗）",
+          "englishDefinition": "offensive term for a homosexual man",
+          "status": "needs_human_review"
+        },
+        {
+          "senseId": "queen%1:06:01::",
+          "meaningZhTW": "撲克牌的 Q 牌",
+          "englishDefinition": "one of four face cards in a deck bearing a picture of a queen",
+          "status": "needs_human_review"
+        },
+        {
+          "senseId": "queen%1:06:00::",
+          "meaningZhTW": "西洋棋的后",
+          "englishDefinition": "(chess) the most powerful piece",
+          "status": "needs_human_review"
+        },
+        {
+          "senseId": "queen%1:05:02::",
+          "meaningZhTW": "裸鼴鼠群體中的繁殖雌體",
+          "englishDefinition": "an especially large mole rat and the only member of a colony of naked mole rats to bear offspring which are sired by only a few males",
+          "status": "needs_human_review"
+        },
+        {
+          "senseId": "queen%1:05:03::",
+          "meaningZhTW": "母貓",
+          "englishDefinition": "female cat",
+          "status": "needs_human_review"
+        },
+        {
+          "senseId": "queen%1:18:05::",
+          "meaningZhTW": "女子冠軍",
+          "englishDefinition": "a female competitor who holds a preeminent position",
+          "status": "needs_human_review"
+        }
+      ],
+      "sourceLayer": [
+        "7000vocs_四欄整理.csv",
+        "src/data/words.js",
+        "src/data/wordDefinitionsZhTW_L1.js"
+      ],
+      "status": "needs_human_review",
+      "canonicalCorrectionEntry": "Pending review; add exact (wordId, senseId) records to reports/dictionary-safety-reviewed-senses.json after review",
+      "explanation": "Proposal only; neither the base word table nor generated snapshots are auto-fixed.",
+      "references": [
+        "https://dict.revised.moe.edu.tw/dictView.jsp?ID=58999&la=0&powerMode=0",
+        "https://sutian.moe.edu.tw/zh-hant/su/1234/"
+      ]
+    },
+    {
+      "wordId": "typhoon-1937",
+      "word": "typhoon",
+      "level": 2,
+      "currentBaseMeaning": "臺風",
+      "issueType": "TAIWAN_ORTHOGRAPHY",
+      "recommendedBaseMeaning": "颱風",
+      "affectedSenseIds": [
+        "typhoon%1:19:00::"
+      ],
+      "recommendedSenseTranslations": [
+        {
+          "senseId": "typhoon%1:19:00::",
+          "meaningZhTW": "颱風",
+          "englishDefinition": "a tropical cyclone occurring in the western Pacific or Indian oceans",
+          "status": "needs_human_review"
+        }
+      ],
+      "sourceLayer": [
+        "7000vocs_四欄整理.csv",
+        "src/data/words.js",
+        "src/data/wordDefinitionsZhTW_L2.js"
+      ],
+      "status": "needs_human_review",
+      "canonicalCorrectionEntry": "Pending review; add exact (wordId, senseId) records to reports/dictionary-safety-reviewed-senses.json after review",
+      "explanation": "Proposal only; neither the base word table nor generated snapshots are auto-fixed.",
+      "references": [
+        "https://www.cwa.gov.tw/V8/C/P/Typhoon/TY_WARN.html"
+      ]
+    },
+    {
+      "wordId": "agriculture-2020",
+      "word": "agriculture",
+      "level": 3,
+      "currentBaseMeaning": "農業",
+      "issueType": "BAD_CONTEXT_HINT",
+      "recommendedBaseMeaning": "農業",
+      "affectedSenseIds": [
+        "agriculture%1:04:01::",
+        "agriculture%1:04:00::",
+        "agriculture%1:14:00::"
+      ],
+      "recommendedSenseTranslations": [
+        {
+          "senseId": "agriculture%1:04:01::",
+          "meaningZhTW": "大型農業企業",
+          "englishDefinition": "a large-scale farming enterprise",
+          "status": "needs_human_review"
+        },
+        {
+          "senseId": "agriculture%1:04:00::",
+          "meaningZhTW": "耕作；農業生產",
+          "englishDefinition": "the practice of cultivating the land or raising stock",
+          "status": "needs_human_review"
+        },
+        {
+          "senseId": "agriculture%1:14:00::",
+          "meaningZhTW": "農業從業者",
+          "englishDefinition": "the class of people engaged in growing food",
+          "status": "needs_human_review"
+        }
+      ],
+      "sourceLayer": [
+        "7000vocs_四欄整理.csv",
+        "src/data/words.js",
+        "src/data/wordDefinitionsZhTW_L3.js",
+        "src/data/wordDefinitionsZhTW_L3_overrides.js"
+      ],
+      "status": "needs_human_review",
+      "canonicalCorrectionEntry": "Pending review; add exact (wordId, senseId) records to reports/dictionary-safety-reviewed-senses.json after review",
+      "explanation": "Legacy raising.includes(sing) added a music label. B0 quarantines the heuristic without auto-approving these recommendations.",
+      "references": []
+    },
+    {
+      "wordId": "wound-2001",
+      "word": "wound",
+      "level": 2,
+      "currentBaseMeaning": "創傷",
+      "issueType": "BAD_CONTEXT_HINT",
+      "recommendedBaseMeaning": "創傷",
+      "affectedSenseIds": [
+        "wound%1:26:00::",
+        "wound%1:11:00::",
+        "wound%1:12:00::",
+        "wound%2:29:00::",
+        "wound%2:37:00::",
+        "wound%1:04:00::"
+      ],
+      "recommendedSenseTranslations": [
+        {
+          "senseId": "wound%1:26:00::",
+          "meaningZhTW": "傷口；創傷",
+          "englishDefinition": "an injury to living tissue (especially an injury involving a cut or break in the skin)",
+          "status": "needs_human_review"
+        },
+        {
+          "senseId": "wound%1:11:00::",
+          "meaningZhTW": "戰鬥造成的傷亡",
+          "englishDefinition": "a casualty to military personnel resulting from combat",
+          "status": "needs_human_review"
+        },
+        {
+          "senseId": "wound%1:12:00::",
+          "meaningZhTW": "心靈創傷；感情上的傷害",
+          "englishDefinition": "a figurative injury (to your feelings or pride)",
+          "status": "needs_human_review"
+        },
+        {
+          "senseId": "wound%2:29:00::",
+          "meaningZhTW": "使受傷",
+          "englishDefinition": "cause injuries or bodily harm to",
+          "status": "needs_human_review"
+        },
+        {
+          "senseId": "wound%2:37:00::",
+          "meaningZhTW": "傷害感情",
+          "englishDefinition": "hurt the feelings of",
+          "status": "needs_human_review"
+        },
+        {
+          "senseId": "wound%1:04:00::",
+          "meaningZhTW": "造成傷口的行為",
+          "englishDefinition": "the act of inflicting a wound",
+          "status": "needs_human_review"
+        }
+      ],
+      "sourceLayer": [
+        "7000vocs_四欄整理.csv",
+        "src/data/words.js",
+        "src/data/wordDefinitionsZhTW_L2.js",
+        "src/data/wordDefinitionsZhTW_L2_overrides.js"
+      ],
+      "status": "needs_human_review",
+      "canonicalCorrectionEntry": "Pending review; add exact (wordId, senseId) records to reports/dictionary-safety-reviewed-senses.json after review",
+      "explanation": "Legacy feelings.includes(fee) added a financial label. B0 quarantines it; recommendations still require review.",
+      "references": []
+    },
+    {
+      "wordId": "cell-1136",
+      "word": "cell",
+      "level": 2,
+      "currentBaseMeaning": "單元",
+      "issueType": "STALE_TRANSLATION_SNAPSHOT",
+      "recommendedBaseMeaning": "單元；細胞；電池；牢房",
+      "affectedSenseIds": [
+        "cell%1:03:00::",
+        "cell%1:06:00::",
+        "cell%1:06:01::"
+      ],
+      "recommendedSenseTranslations": [
+        {
+          "senseId": "cell%1:03:00::",
+          "meaningZhTW": "細胞",
+          "englishDefinition": "(biology) the basic structural and functional unit of all organisms; they may exist as independent units of life (as in monads) or may form colonies or tissues as in higher plants and animals",
+          "status": "ai_reviewed"
+        },
+        {
+          "senseId": "cell%1:06:00::",
+          "meaningZhTW": "電池",
+          "englishDefinition": "a device that delivers an electric current as the result of a chemical reaction",
+          "status": "ai_reviewed"
+        },
+        {
+          "senseId": "cell%1:06:01::",
+          "meaningZhTW": "牢房",
+          "englishDefinition": "a room where a prisoner is kept",
+          "status": "ai_reviewed"
+        }
+      ],
+      "sourceLayer": [
+        "7000vocs_四欄整理.csv",
+        "src/data/words.js",
+        "src/data/wordDefinitionsZhTW_L2.js"
+      ],
+      "status": "resolved_ai_reviewed_senses_base_unchanged",
+      "canonicalCorrectionEntry": "reports/dictionary-safety-reviewed-senses.json",
+      "explanation": "Priority/raw Primary are correct. Two generated senses were 單元 and prison sense was absent. Three exact source senses now have explicit AI review evidence; the base gloss is unchanged.",
+      "references": []
+    }
+  ],
+  "reviewArtifacts": [
+    {
+      "sourceArtifact": "reports/zhTW-level1-reviewed-first30.csv",
+      "sha256": "410c87148b4eda8751490641e24cc7a16accb7f1c99267d59cce004a2ed7d9db",
+      "localArtifact": "provenance/files/zhTW-level1-reviewed-first30.csv"
+    },
+    {
+      "sourceArtifact": "reports/zhTW-level1-batch2-approved.csv",
+      "sha256": "2376efa83dd14eae0f4a8cc3c4c716e81b72443c17ddc76f5409f6296be67cee",
+      "localArtifact": "provenance/files/zhTW-level1-batch2-approved.csv"
+    },
+    {
+      "sourceArtifact": "reports/zhTW-level1-batch3-approved.csv",
+      "sha256": "98c8455e9bdc47d867dbc45bd6a3aeb43ca264b7acf238c23276be8c55b70dfe",
+      "localArtifact": "provenance/files/zhTW-level1-batch3-approved.csv"
+    },
+    {
+      "sourceArtifact": "reports/zhTW-level1-final-reviewed-approved.csv",
+      "sha256": "39f53a360f1414c3f9eed46aa3a6baa51fb80a2623471182f796a44f2d2f2050",
+      "localArtifact": "provenance/files/zhTW-level1-final-reviewed-approved.csv"
+    },
+    {
+      "sourceArtifact": "reports/final-human-review-reviewed-senses.csv",
+      "sha256": "29e822584ca3df007cc51f5f2677c02ec72ec17a5bce8b9f0f6c8e0f182367a8",
+      "localArtifact": "provenance/files/final-human-review-reviewed-senses.csv"
+    },
+    {
+      "sourceArtifact": "reports/contextual-approved-senses.json",
+      "sha256": "90a93fad35198c92418fd34b0b626816481ce311ffa34509e6f0fab48ab38226",
+      "localArtifact": "provenance/files/contextual-approved-senses.json"
+    },
+    {
+      "sourceArtifact": "reports/dictionary-safety-reviewed-senses.json",
+      "sha256": "7d76a9a5d0d2bb93ecdf70c034a8330afa73b0183f5c30fee86502baa8d68014",
+      "localArtifact": "provenance/files/dictionary-safety-reviewed-senses.json"
+    }
+  ],
+  "inputHashes": {
+    "reports/contextual-approved-senses.json": "90a93fad35198c92418fd34b0b626816481ce311ffa34509e6f0fab48ab38226",
+    "reports/dictionary-safety-reviewed-senses.json": "7d76a9a5d0d2bb93ecdf70c034a8330afa73b0183f5c30fee86502baa8d68014",
+    "reports/final-human-review-reviewed-senses.csv": "29e822584ca3df007cc51f5f2677c02ec72ec17a5bce8b9f0f6c8e0f182367a8",
+    "reports/known-zhTW-quality-issues.json": "ef5f24d05514637bd59dac5e843160bf3cd6ffd7e3ed328b2108f2a668ab5a8e",
+    "reports/vocabulary-identity-baseline.json": "7d8480cd29cfbb6f4e39fdd3c54893dde6681851b86d67a4198b3dc5d1f6fb52",
+    "reports/zhTW-level1-batch2-approved.csv": "2376efa83dd14eae0f4a8cc3c4c716e81b72443c17ddc76f5409f6296be67cee",
+    "reports/zhTW-level1-batch3-approved.csv": "98c8455e9bdc47d867dbc45bd6a3aeb43ca264b7acf238c23276be8c55b70dfe",
+    "reports/zhTW-level1-final-reviewed-approved.csv": "39f53a360f1414c3f9eed46aa3a6baa51fb80a2623471182f796a44f2d2f2050",
+    "reports/zhTW-level1-reviewed-first30.csv": "410c87148b4eda8751490641e24cc7a16accb7f1c99267d59cce004a2ed7d9db",
+    "src/data/learnerPriorityOverrides.js": "94d7bfeade02249d73f1b4bd7d0e50f905f44f18915e312b23ccdf1db6f6da38",
+    "src/data/translationPolicy.js": "1d94b1efc2daf9957d7dc93210f6712739ef1ac44036e44e6336862e11d0f717",
+    "src/data/translationReviewRegistry.js": "92e69f6c7b196cd1639a4aea8d316ab92ee9d50eab07bf20a9f08a344cd6a1ad",
+    "src/data/wordDefinitions.js": "4c687159b01d9f91de29c19beae00bb4c1e16f90306efe2c61874c535a06c395",
+    "src/data/wordDefinitionsZhTW_L1.js": "ba1e7ea3fee619cbfbd7d86365f32e50d46c8cd897d8be8ccc2d9924e24c3975",
+    "src/data/wordDefinitionsZhTW_L1_overrides.js": "04c7180e2cb76f35b0ca658abca837aa6786785a5ec756500cbb5f2396f545c0",
+    "src/data/wordDefinitionsZhTW_L2.js": "384a51e9a897103b32a60f658803c63509dd6db837c0d8ba938806a733958107",
+    "src/data/wordDefinitionsZhTW_L2_overrides.js": "c6f597dc6a64e245c1f0410a279630304941288a7e605e0f7ed260f09251475c",
+    "src/data/wordDefinitionsZhTW_L3.js": "e93ebfaf31e04dcb9e081d64af187a06b7bed9891e60546b88c6b8bb4b8147a4",
+    "src/data/wordDefinitionsZhTW_L3_overrides.js": "6437479499bf6e0bde091657012626f21f6d979da7861e1b1bcc9dccf4d3a989",
+    "src/data/wordDefinitionsZhTW_L4.js": "8aeb542c274018f4b00304814fae1b604acf4a46a547af296def8634ccfe384a",
+    "src/data/wordDefinitionsZhTW_L4_overrides.js": "c312126f2b35188d1aec6797d2af86dbcbff858baefee804fa5d502f74238eaf",
+    "src/data/wordDefinitionsZhTW_L5.js": "2426523afcd5741220efe739cbe2ef3f91ddb1bef2b4a15720c029eb7236e247",
+    "src/data/wordDefinitionsZhTW_L5_overrides.js": "73791608671a2df76bf52e1d61a4ce10ec7597ca4491c18648c745bbdc70c147",
+    "src/data/wordDefinitionsZhTW_L6.js": "b320859dc56a8d8cf189413b2d691213b625c13fc70a812e451f01ca78731f6f",
+    "src/data/wordDefinitionsZhTW_L6_overrides.js": "ea13185f25dbf12edffe0c72038bcf662295e04f59f83241045b4737cb2a5f34",
+    "src/data/words.js": "e1056e85fb2f2ff1dd7c1d8e865c3e2e0d2c1e9ae1ee84cb1936e947322e7250"
+  }
+}

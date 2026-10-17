@@ -1,0 +1,5039 @@
+[
+  {
+    "senseId": "anger%1:26:00::",
+    "meaningZhTW": "憤怒狀態",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "anger",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "missing-7",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "appearance%1:11:00::",
+    "meaningZhTW": "出現；露面",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "appearance",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "missing-7",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "appreciate%2:37:00::",
+    "meaningZhTW": "感激；感謝",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "appreciate",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "missing-7",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "appreciate%2:40:00::",
+    "meaningZhTW": "增值；升值",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "appreciate",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "missing-7",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "approach%2:42:00::",
+    "meaningZhTW": "向…靠近",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "approach",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "missing-7",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "approach%2:41:00::",
+    "meaningZhTW": "接近；近似",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "approach",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "missing-7",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "army%1:14:01::",
+    "meaningZhTW": "大群（有特定目的的人）",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "army",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "missing-7",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "attempt%1:04:00::",
+    "meaningZhTW": "嘗試；努力",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "attempt",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-1",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "attempt%1:04:02::",
+    "meaningZhTW": "攻擊；襲擊",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "attempt",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-1",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "avoid%2:41:03::",
+    "meaningZhTW": "避免做；克制不做",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "avoid",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-1",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "backward%3:00:02::",
+    "meaningZhTW": "羞怯的；退縮的",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "backward",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-1",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "backward%5:00:00:retarded:00",
+    "meaningZhTW": "智力發展遲緩的",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "backward",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-1",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "backward%4:02:01::",
+    "meaningZhTW": "倒退地；反向地",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "backward/backwards",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-1",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "bar%1:06:04::",
+    "meaningZhTW": "酒吧",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "bar",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-1",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "bar%1:06:05::",
+    "meaningZhTW": "吧台",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "bar",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-1",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "base%1:06:01::",
+    "meaningZhTW": "基座；底部",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "base",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-1",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "base%1:06:02::",
+    "meaningZhTW": "壘包（棒球）",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "base",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-1",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "basis%1:24:00::",
+    "meaningZhTW": "基礎關係",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "basis",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-1",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "basis%1:09:00::",
+    "meaningZhTW": "基本原則；假設",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "basis",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-1",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "basis%1:24:01::",
+    "meaningZhTW": "基底；主要部分",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "basis",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-1",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "battle%1:04:01::",
+    "meaningZhTW": "奮鬥；鬥爭",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "battle",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-1",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "beat%1:15:00::",
+    "meaningZhTW": "巡邏路線",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "beat",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-1",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "beat%1:11:00::",
+    "meaningZhTW": "心跳；脈搏",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "beat",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-1",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "blanket%1:17:00::",
+    "meaningZhTW": "覆蓋物",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "blanket",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "blanket%1:06:01::",
+    "meaningZhTW": "鉛屏蔽層（核反應爐）",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "blanket",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "conflict-resolution",
+    "reviewDecision": "REVISE",
+    "conflictDetected": false
+  },
+  {
+    "senseId": "burst%2:30:00::",
+    "meaningZhTW": "破裂；爆開",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "burst",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "burst%2:37:00::",
+    "meaningZhTW": "突然釋放；爆發",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "burst",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "conflict-resolution",
+    "reviewDecision": "REVISE",
+    "conflictDetected": false
+  },
+  {
+    "senseId": "cabbage%1:13:00::",
+    "meaningZhTW": "高麗菜；甘藍菜",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "cabbage",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "cabbage%1:21:00::",
+    "meaningZhTW": "鈔票（俚語）",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "cabbage",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "calendar%1:28:00::",
+    "meaningZhTW": "曆法",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "calendar",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "calendar%1:14:00::",
+    "meaningZhTW": "日曆",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "calendar",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "capital%1:21:01::",
+    "meaningZhTW": "資本；資金",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "capital",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      },
+      {
+        "level": 4,
+        "word": "capital(ism)",
+        "file": "wordDefinitionsZhTW_L4_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "castle%1:06:02::",
+    "meaningZhTW": "大宅邸",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "castle",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "castle%1:06:00::",
+    "meaningZhTW": "城堡",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "castle",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "castle%1:06:01::",
+    "meaningZhTW": "車（西洋棋）",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "castle",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "cause%1:11:00::",
+    "meaningZhTW": "原因；起因",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "cause",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "cause%1:10:00::",
+    "meaningZhTW": "理由；正當理由",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "cause",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "challenge%1:26:00::",
+    "meaningZhTW": "挑戰；難題",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "challenge",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "challenge%1:10:00::",
+    "meaningZhTW": "挑戰；邀戰",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "challenge",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "challenge%1:10:01::",
+    "meaningZhTW": "質疑；要求說明",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "challenge",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "charge%2:32:02::",
+    "meaningZhTW": "指控；指責",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "charge",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "charge%2:40:03::",
+    "meaningZhTW": "索價；收費",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "charge",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "china%1:06:00::",
+    "meaningZhTW": "瓷器",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "china",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "click%2:38:00::",
+    "meaningZhTW": "喀噠作響地移動或碰擊",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "click",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "click%2:39:00::",
+    "meaningZhTW": "發出滴答聲",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "click",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "click%2:39:01::",
+    "meaningZhTW": "連續發出喀嚓聲",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "click",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "click%1:11:00::",
+    "meaningZhTW": "喀嚓聲",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "click",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "click%1:10:00::",
+    "meaningZhTW": "吸氣音（語音學）",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "click",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "command%1:10:00::",
+    "meaningZhTW": "命令；指令",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "command",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "command%1:07:00::",
+    "meaningZhTW": "指揮權；控制權",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "command",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "company%1:14:01::",
+    "meaningZhTW": "公司；商號",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "company",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "conflict%1:12:00::",
+    "meaningZhTW": "心理衝突；矛盾",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "conflict",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "consider%2:31:00::",
+    "meaningZhTW": "認為；把...看作",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "consider",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "consider%2:39:00::",
+    "meaningZhTW": "仔細考慮",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "consider",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "consider%2:31:01::",
+    "meaningZhTW": "以…為例考慮；考察",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "consider",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "contract%1:10:01::",
+    "meaningZhTW": "合約橋牌的定約",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "contract",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "crowd%2:38:01::",
+    "meaningZhTW": "趕攏；驅使成群",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "crowd",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "crowd%2:42:00::",
+    "meaningZhTW": "擠滿；塞滿",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "crowd",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "crowd%2:38:00::",
+    "meaningZhTW": "聚集；擁擠",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "crowd",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "damage%1:11:00::",
+    "meaningZhTW": "損害；破壞",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "damage",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "degree%1:07:00::",
+    "meaningZhTW": "程度；等級",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "degree",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "degree%1:26:01::",
+    "meaningZhTW": "階段；步驟",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "degree",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "depth%1:07:01::",
+    "meaningZhTW": "深度；深刻程度",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "depth",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "depth%1:26:00::",
+    "meaningZhTW": "墮落；道德低下",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "depth",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "desert%2:41:00::",
+    "meaningZhTW": "叛逃；擅離職守",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "desert",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "desert%2:38:02::",
+    "meaningZhTW": "拋棄；遺棄",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "desert",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "diamond%1:21:00::",
+    "meaningZhTW": "已切割的鑽石",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "diamond",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "diamond%1:27:00::",
+    "meaningZhTW": "金剛石（礦物）",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "diamond",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "diamond%1:25:00::",
+    "meaningZhTW": "菱形",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "diamond",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "direct%3:00:00::",
+    "meaningZhTW": "筆直的；直線的",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "direct",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "direct%2:32:00::",
+    "meaningZhTW": "指揮；下令",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "direct",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "direct%2:36:00::",
+    "meaningZhTW": "導演（戲劇或電影）",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "direct",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "disappear%2:39:00::",
+    "meaningZhTW": "消失；不見",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "disappear",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "disappear%2:30:02::",
+    "meaningZhTW": "滅絕；消亡",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "disappear",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "discover%2:39:03::",
+    "meaningZhTW": "發現；察覺",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "discover",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "discover%2:36:00::",
+    "meaningZhTW": "發現；有所發現",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "discover",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "division%1:14:00::",
+    "meaningZhTW": "師（軍隊編制）",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "division",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "division%1:09:00::",
+    "meaningZhTW": "部分；分支",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "division",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "division%1:04:00::",
+    "meaningZhTW": "分割；劃分",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "division",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "drawer%1:06:00::",
+    "meaningZhTW": "抽屜",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "drawer",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "drawer%1:18:00::",
+    "meaningZhTW": "繪圖者；畫家",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "drawer",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "duty%1:04:00::",
+    "meaningZhTW": "責任；義務",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "duty",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "duty%1:21:00::",
+    "meaningZhTW": "關稅；稅",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "duty",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "ease%2:38:00::",
+    "meaningZhTW": "緩慢移動；小心移動",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "ease",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "ease%2:29:00::",
+    "meaningZhTW": "減輕（疼痛或不適）",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "ease",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "ease%2:30:00::",
+    "meaningZhTW": "使更容易；減輕",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "ease",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "eastern%3:00:02::",
+    "meaningZhTW": "美國東部的",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "eastern",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "effect%1:19:00::",
+    "meaningZhTW": "效應；結果",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "effect",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "effect%1:09:00::",
+    "meaningZhTW": "效果；印象",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "effect",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "entrance%1:06:00::",
+    "meaningZhTW": "入口；大門",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "entrance",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "entrance%1:04:00::",
+    "meaningZhTW": "進入；入場",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "entrance",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "escape%2:38:00::",
+    "meaningZhTW": "逃跑；逃脫",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "escape",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "escape%2:32:00::",
+    "meaningZhTW": "免於；逃過",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "escape",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "escape%2:32:04::",
+    "meaningZhTW": "逃脫懲罰；未受追究",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "escape",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "fear%1:12:00::",
+    "meaningZhTW": "恐懼；害怕",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "fear",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "fear%1:12:01::",
+    "meaningZhTW": "擔憂；焦慮",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "fear",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "field%1:15:04::",
+    "meaningZhTW": "戰場",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "field",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "field%1:15:01::",
+    "meaningZhTW": "實地；野外（工作或研究）",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "field",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "figure%2:31:01::",
+    "meaningZhTW": "估計；認為",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "figure",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "figure%2:42:00::",
+    "meaningZhTW": "扮演角色；出現於",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "figure",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "figure%2:36:00::",
+    "meaningZhTW": "想像；設想",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "figure",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "focus%2:31:00::",
+    "meaningZhTW": "集中注意力",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "focus",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "focus%2:31:01::",
+    "meaningZhTW": "使聚焦；使集中",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "focus",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "forth%4:02:00::",
+    "meaningZhTW": "向外；離開",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "forth",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "forth%4:02:02::",
+    "meaningZhTW": "出現；顯露",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "forth",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "forward%1:04:00::",
+    "meaningZhTW": "前鋒（球類運動）",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "forward",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "goal%1:09:00::",
+    "meaningZhTW": "目標；目的",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "goal",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "goal%1:15:00::",
+    "meaningZhTW": "終點；目的地",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "goal",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "grape%1:06:00::",
+    "meaningZhTW": "葡萄彈（早期砲彈）",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "grape",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "guard%2:41:00::",
+    "meaningZhTW": "看守；監視",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "guard",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "guard%2:33:00::",
+    "meaningZhTW": "保衛；保護",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "guard",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "guard%2:33:03::",
+    "meaningZhTW": "防守；防範",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "guard",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "gun%1:06:01::",
+    "meaningZhTW": "火砲；大砲",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "gun",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "judgment%1:09:04::",
+    "meaningZhTW": "判斷；看法",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "judgment/judgement",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "justice%1:07:00::",
+    "meaningZhTW": "公平；公正",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "justice",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "lift%2:38:00::",
+    "meaningZhTW": "舉起；抬起",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "lift",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "lift%2:35:00::",
+    "meaningZhTW": "搬起；挪動",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "lift",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "lift%1:04:02::",
+    "meaningZhTW": "臨時協助；幫助",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "lift",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "lift%1:19:00::",
+    "meaningZhTW": "升力（空氣動力學）",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "lift",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "major%1:18:01::",
+    "meaningZhTW": "主修生",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "major",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "major%1:09:00::",
+    "meaningZhTW": "主修科目",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "major",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "master%1:18:00::",
+    "meaningZhTW": "大師；名家",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "master",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "master%1:18:01::",
+    "meaningZhTW": "高手；能擊敗對手的人",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "master",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-2",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "mate%2:35:00::",
+    "meaningZhTW": "交配",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "mate",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "mate%2:35:02::",
+    "meaningZhTW": "使結合；使配對",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "mate",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "mate%2:33:00::",
+    "meaningZhTW": "將死（西洋棋）",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "mate",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "measure%1:03:00::",
+    "meaningZhTW": "量；數量",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "measure(ment)",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      },
+      {
+        "level": 4,
+        "word": "measure(s)",
+        "file": "wordDefinitionsZhTW_L4_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "military%3:00:01::",
+    "meaningZhTW": "軍隊的；軍事的",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "military",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "nod%2:32:01::",
+    "meaningZhTW": "點頭示意",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "nod",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "nod%2:32:00::",
+    "meaningZhTW": "點頭（表示同意或確認）",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "nod",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "northern%3:00:02::",
+    "meaningZhTW": "美國北方的",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "northern",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "northern%5:00:01:north:00",
+    "meaningZhTW": "從北邊吹來的（風）",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "northern",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "operator%1:24:00::",
+    "meaningZhTW": "運算子；運算符號",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "operator",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "pardon%1:04:00::",
+    "meaningZhTW": "寬恕；原諒",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "pardon",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "peace%1:26:01::",
+    "meaningZhTW": "和睦；和平關係",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "peace",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "peace%1:12:00::",
+    "meaningZhTW": "平靜；安寧",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "peace",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "peaceful%5:00:00:nonviolent:00",
+    "meaningZhTW": "和平抗議的；非暴力的",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "peaceful",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "poison%1:07:00::",
+    "meaningZhTW": "毒害物；有害事物",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "poison",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "pop%1:18:00::",
+    "meaningZhTW": "老爹（對父親的暱稱）",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "pop",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "pop%1:13:00::",
+    "meaningZhTW": "汽水",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "pop",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "pop%1:11:00::",
+    "meaningZhTW": "砰然聲",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "pop",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "position%1:15:00::",
+    "meaningZhTW": "位置；方位",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "position",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "position%1:15:02::",
+    "meaningZhTW": "陣地",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "position",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "position%1:09:00::",
+    "meaningZhTW": "立場；態度",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "position",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "post%1:04:00::",
+    "meaningZhTW": "職位；崗位",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "post",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "pound%1:23:09::",
+    "meaningZhTW": "磅（重量單位）",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "pound",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "pound%1:23:01::",
+    "meaningZhTW": "英鎊（貨幣單位）",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "pound",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "pound%1:23:10::",
+    "meaningZhTW": "藥衡磅",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "pound",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "progress%1:04:01::",
+    "meaningZhTW": "進展；進步",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "progress",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "progress%2:30:00::",
+    "meaningZhTW": "進步；發展",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "progress",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "progress%2:30:01::",
+    "meaningZhTW": "逐步形成；累積",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "progress",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "protect%2:33:00::",
+    "meaningZhTW": "保護；防衛",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "protect",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "protect%2:33:01::",
+    "meaningZhTW": "實行保護關稅",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "protect",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "range%1:07:00::",
+    "meaningZhTW": "範圍；領域",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "range",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "range%1:15:01::",
+    "meaningZhTW": "有效範圍；作用範圍",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "range",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "range%1:15:02::",
+    "meaningZhTW": "牧場；放牧地",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "range",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "range%2:42:01::",
+    "meaningZhTW": "在...範圍內變動",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "range",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "range%2:38:00::",
+    "meaningZhTW": "漫遊；徘徊",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "range",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "range%2:42:03::",
+    "meaningZhTW": "射程可達；能射及",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "range",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "realize%2:31:00::",
+    "meaningZhTW": "意識到；明白",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "realize",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "refuse%2:40:00::",
+    "meaningZhTW": "拒絕相信；否認",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "refuse",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "refuse%2:42:00::",
+    "meaningZhTW": "躲避；使困惑",
+    "status": "pending",
+    "targets": [
+      {
+        "level": 2,
+        "word": "refuse",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "HUMAN_REVIEW"
+  },
+  {
+    "senseId": "regular%1:18:00::",
+    "meaningZhTW": "常客；老主顧",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "regular",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "regular%1:18:01::",
+    "meaningZhTW": "中堅分子；忠實追隨者",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "regular",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "rent%1:21:00::",
+    "meaningZhTW": "租金",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "rent",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "rent%1:17:00::",
+    "meaningZhTW": "裂口；破裂處",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "rent",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "rent%1:21:01::",
+    "meaningZhTW": "地租",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "rent",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "rent%2:41:01::",
+    "meaningZhTW": "出租",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "rent",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "rent%2:40:01::",
+    "meaningZhTW": "出租；租給",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "rent",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "rent%2:40:00::",
+    "meaningZhTW": "租賃；雇用",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "rent",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "repair%2:30:00::",
+    "meaningZhTW": "修理；修補",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "repair",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "repair%2:40:00::",
+    "meaningZhTW": "彌補；補救",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "repair",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "respect%2:31:00::",
+    "meaningZhTW": "尊敬；敬重",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "respect",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "review%2:31:00::",
+    "meaningZhTW": "複習；重新檢視",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "review",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "review%2:32:00::",
+    "meaningZhTW": "評論；評鑑",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "review",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "review%2:31:02::",
+    "meaningZhTW": "閱兵；檢閱",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "review",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "scare%1:26:00::",
+    "meaningZhTW": "恐慌（群眾）",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "scare",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "scare%1:12:00::",
+    "meaningZhTW": "驚嚇",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "scare",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "sense%1:10:00::",
+    "meaningZhTW": "意思；含義",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "sense",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "sense%1:09:02::",
+    "meaningZhTW": "感官機能",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "sense",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "sense%2:39:00::",
+    "meaningZhTW": "感覺到",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "sense",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "sense%2:39:02::",
+    "meaningZhTW": "感測；探測",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "sense",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "shame%1:26:00::",
+    "meaningZhTW": "羞恥；恥辱",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "shame",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "shame%1:11:00::",
+    "meaningZhTW": "遺憾的事；可惜",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "shame",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "shell%1:06:00::",
+    "meaningZhTW": "炮彈",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "shell",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "shell%1:05:02::",
+    "meaningZhTW": "甲殼；硬殼",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "shell",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "shock%1:12:01::",
+    "meaningZhTW": "震驚",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "shock",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "shock%1:04:00::",
+    "meaningZhTW": "觸電；電擊",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "shock",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "shoot%2:41:00::",
+    "meaningZhTW": "射殺",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "shoot",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "shoot%2:33:00::",
+    "meaningZhTW": "射擊；開槍",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "shoot",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "shot%1:04:00::",
+    "meaningZhTW": "射擊；開火",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "shot",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "shot%1:06:00::",
+    "meaningZhTW": "彈丸；子彈",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "shot",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "shot%1:04:06::",
+    "meaningZhTW": "擊球；擊打",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "shot",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "shy%3:00:00::",
+    "meaningZhTW": "害羞的",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "shy",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "shy%5:00:00:insufficient:00",
+    "meaningZhTW": "不足的；欠缺的",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "shy",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "slip%1:04:05::",
+    "meaningZhTW": "小錯誤；疏漏",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "slip",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "slip%1:27:00::",
+    "meaningZhTW": "泥漿；陶瓷泥漿",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "slip",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "snail%1:05:00::",
+    "meaningZhTW": "螺；蝸牛",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "snail",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "southern%3:00:02::",
+    "meaningZhTW": "美國南方的",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "southern",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "southern%3:00:01::",
+    "meaningZhTW": "南方的",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "southern",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "sport%1:04:00::",
+    "meaningZhTW": "運動；體育競技",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "sport",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "sport%1:04:01::",
+    "meaningZhTW": "職業運動；職業體育",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "sport",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "sport%1:18:03::",
+    "meaningZhTW": "避暑遊客",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "sport",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "spread%1:11:00::",
+    "meaningZhTW": "蔓延；擴散",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "spread",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "spread%1:07:02::",
+    "meaningZhTW": "差額；差距",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "spread",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "spread%1:06:01::",
+    "meaningZhTW": "大農場；大牧場",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "spread",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "standard%1:10:00::",
+    "meaningZhTW": "標準；基準",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "standard",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "standard%1:09:00::",
+    "meaningZhTW": "標準；準則",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "standard",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "standard%1:23:00::",
+    "meaningZhTW": "木材的標準計量單位",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "standard",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "steel%1:27:00::",
+    "meaningZhTW": "鋼；鋼鐵",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "steel",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "steel%1:06:00::",
+    "meaningZhTW": "磨刀棒；磨刀鋼",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "steel",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "step%1:23:00::",
+    "meaningZhTW": "一步的距離",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "step",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "step%1:04:00::",
+    "meaningZhTW": "腳步；跨步",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "step",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "stream%2:29:00::",
+    "meaningZhTW": "流出；湧出",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "stream",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "stream%2:38:03::",
+    "meaningZhTW": "大量湧動；湧進",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "stream",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "strike%1:04:00::",
+    "meaningZhTW": "罷工",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "strike",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "strike%1:04:02::",
+    "meaningZhTW": "軍事打擊；襲擊",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "strike",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "strike%1:11:00::",
+    "meaningZhTW": "輕擊；輕輕的一擊",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "strike",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "strike%2:37:00::",
+    "meaningZhTW": "給人以…印象",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "strike",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "strike%2:35:01::",
+    "meaningZhTW": "碰撞；撞擊",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "strike",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "struggle%2:41:00::",
+    "meaningZhTW": "努力；奮鬥",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "struggle",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "struggle%2:35:00::",
+    "meaningZhTW": "搏鬥；抗爭",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "struggle",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "APPROVE"
+  },
+  {
+    "senseId": "tour%1:04:00::",
+    "meaningZhTW": "環遊；環繞一地的行程",
+    "status": "ai_reviewed",
+    "targets": [
+      {
+        "level": 2,
+        "word": "tour",
+        "file": "wordDefinitionsZhTW_L2_overrides.js"
+      }
+    ],
+    "source": "contextual-review",
+    "sourceBatch": "batch-3",
+    "reviewDecision": "REVISE"
+  },
+  {
+    "senseId": "basics%1:10:00::",
+    "meaningZhTW": "基礎；基本要點",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 2,
+        "word": "basics"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "PARTIAL_MERGE_RECOMMENDED"
+  },
+  {
+    "senseId": "basics%1:09:00::",
+    "meaningZhTW": "基本原理；基本原則",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 2,
+        "word": "basics"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "PARTIAL_MERGE_RECOMMENDED"
+  },
+  {
+    "senseId": "brain%1:08:00::",
+    "meaningZhTW": "大腦（器官）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 2,
+        "word": "brain"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "PARTIAL_MERGE_RECOMMENDED"
+  },
+  {
+    "senseId": "brain%1:09:00::",
+    "meaningZhTW": "智力；腦力",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 2,
+        "word": "brain"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "PARTIAL_MERGE_RECOMMENDED"
+  },
+  {
+    "senseId": "brain%1:09:01::",
+    "meaningZhTW": "頭腦；心智",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 2,
+        "word": "brain"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "PARTIAL_MERGE_RECOMMENDED"
+  },
+  {
+    "senseId": "complex%1:09:00::",
+    "meaningZhTW": "複合體；綜合體（概念）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 2,
+        "word": "complex"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "complex%1:27:00::",
+    "meaningZhTW": "錯合物（化學）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 2,
+        "word": "complex"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "complex%1:12:00::",
+    "meaningZhTW": "情結（心理學）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 2,
+        "word": "complex"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "corn%1:20:00::",
+    "meaningZhTW": "玉米（植物）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 2,
+        "word": "corn"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "corn%1:20:02::",
+    "meaningZhTW": "玉米粒；玉米穀粒",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 2,
+        "word": "corn"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "corn%1:13:00::",
+    "meaningZhTW": "玉米穗；食用玉米",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 2,
+        "word": "corn"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "earthquake%1:11:00::",
+    "meaningZhTW": "地震",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 2,
+        "word": "earthquake"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "earthquake%1:26:00::",
+    "meaningZhTW": "大動盪；劇變（比喻）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 2,
+        "word": "earthquake"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "gold%1:21:00::",
+    "meaningZhTW": "金幣",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 2,
+        "word": "gold"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "gold%1:07:00::",
+    "meaningZhTW": "金色；金黃色",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 2,
+        "word": "gold"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "gold%1:27:00::",
+    "meaningZhTW": "黃金；金（金屬）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 2,
+        "word": "gold"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "hop%1:04:00::",
+    "meaningZhTW": "單腳跳；跳躍",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 2,
+        "word": "hop"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "hop%1:20:00::",
+    "meaningZhTW": "啤酒花（植物）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 2,
+        "word": "hop"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "hop%1:11:00::",
+    "meaningZhTW": "舞會；跳舞聚會（口語）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 2,
+        "word": "hop"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "silver%1:27:00::",
+    "meaningZhTW": "銀；白銀（金屬）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 2,
+        "word": "silver"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "silver%1:21:00::",
+    "meaningZhTW": "銀幣",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 2,
+        "word": "silver"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "silver%1:07:00::",
+    "meaningZhTW": "銀色；銀灰色",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 2,
+        "word": "silver"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "spider%1:05:00::",
+    "meaningZhTW": "蜘蛛",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 2,
+        "word": "spider"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "spider%1:10:00::",
+    "meaningZhTW": "網路爬蟲；網路蜘蛛（資訊）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 2,
+        "word": "spider"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "spider%1:06:00::",
+    "meaningZhTW": "鑄鐵平底鍋（舊稱）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 2,
+        "word": "spider"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "worm%1:05:00::",
+    "meaningZhTW": "蠕蟲；蟲",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 2,
+        "word": "worm"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "worm%1:10:00::",
+    "meaningZhTW": "電腦蠕蟲；蠕蟲程式",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 2,
+        "word": "worm"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "civil%5:00:00:civilian:00",
+    "meaningZhTW": "非軍事的；平民的",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 3,
+        "word": "civil"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "civil%3:00:00::",
+    "meaningZhTW": "有禮貌的；客氣的",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 3,
+        "word": "civil"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "civil%3:01:01::",
+    "meaningZhTW": "公民的；國內的",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 3,
+        "word": "civil"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "mall%1:06:00::",
+    "meaningZhTW": "步行區；行人步道",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 3,
+        "word": "mall"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "mall%1:06:01::",
+    "meaningZhTW": "購物中心；商場",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 3,
+        "word": "mall"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "peanut%1:20:02::",
+    "meaningZhTW": "花生莢；花生果實",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 3,
+        "word": "peanut"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "peanut%1:20:00::",
+    "meaningZhTW": "花生（植物）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 3,
+        "word": "peanut"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "peanut%1:18:00::",
+    "meaningZhTW": "小不點；個子矮小的孩子（口語）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 3,
+        "word": "peanut"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "pitch%1:07:00::",
+    "meaningZhTW": "音高（聲學）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 3,
+        "word": "pitch"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "pitch%1:04:03::",
+    "meaningZhTW": "投球（棒球／壘球）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 3,
+        "word": "pitch"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "pitch%1:15:00::",
+    "meaningZhTW": "攤位；攤販位置",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 3,
+        "word": "pitch"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "plastic%1:27:00::",
+    "meaningZhTW": "塑膠（材料）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 3,
+        "word": "plastic"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "plastic%1:21:00::",
+    "meaningZhTW": "信用卡；付款卡",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 3,
+        "word": "plastic"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "process%1:04:00::",
+    "meaningZhTW": "過程；程序",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 3,
+        "word": "process"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "process%1:09:00::",
+    "meaningZhTW": "心智過程；認知歷程（心理學）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 3,
+        "word": "process"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "process%1:10:00::",
+    "meaningZhTW": "法院令狀；傳票（法律）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 3,
+        "word": "process"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "screw%1:06:02::",
+    "meaningZhTW": "螺絲；螺釘",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 3,
+        "word": "screw"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "screw%1:06:01::",
+    "meaningZhTW": "螺旋槳",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 3,
+        "word": "screw"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "shallow%3:00:01::",
+    "meaningZhTW": "淺的；不深的",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 3,
+        "word": "shallow"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "shallow%3:00:02::",
+    "meaningZhTW": "不深刻的；不強烈的",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 3,
+        "word": "shallow"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "shallow%5:00:00:superficial:00",
+    "meaningZhTW": "膚淺的；淺薄的（思想／知識）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 3,
+        "word": "shallow"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "van%1:14:01::",
+    "meaningZhTW": "先鋒；前衛團體（尤指藝術）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 3,
+        "word": "van"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "van%1:14:00::",
+    "meaningZhTW": "先頭部隊；前鋒（軍事）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 3,
+        "word": "van"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "van%1:06:02::",
+    "meaningZhTW": "鐵路貨車；行李車廂（英式）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 3,
+        "word": "van"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "anxiety%1:26:00::",
+    "meaningZhTW": "持續性焦慮；焦慮狀態（精神醫學）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 4,
+        "word": "anxiety"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "anxiety%1:12:00::",
+    "meaningZhTW": "焦慮；不安；憂慮（情緒）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 4,
+        "word": "anxiety"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "bond%1:19:00::",
+    "meaningZhTW": "化學鍵（化學）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 4,
+        "word": "bond"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "bond%1:21:02::",
+    "meaningZhTW": "債券（金融）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 4,
+        "word": "bond"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "bond%1:24:00::",
+    "meaningZhTW": "紐帶；聯繫；關係",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 4,
+        "word": "bond"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "calorie%1:23:01::",
+    "meaningZhTW": "卡；小卡（cal，熱量單位）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 4,
+        "word": "calorie"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "calorie%1:23:02::",
+    "meaningZhTW": "大卡；千卡（kcal，食品熱量）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 4,
+        "word": "calorie"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "campaign%2:33:01::",
+    "meaningZhTW": "競選；參選",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 4,
+        "word": "campaign"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "campaign%2:41:10::",
+    "meaningZhTW": "發起運動；積極倡議",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 4,
+        "word": "campaign"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "campaign%2:33:00::",
+    "meaningZhTW": "參加戰役；出征",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 4,
+        "word": "campaign"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "carrier%1:06:03::",
+    "meaningZhTW": "運載車；運輸車輛",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 4,
+        "word": "carrier"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "carrier%1:06:01::",
+    "meaningZhTW": "航空母艦；航母",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 4,
+        "word": "carrier"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "counter%1:06:00::",
+    "meaningZhTW": "櫃檯；櫃台",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 4,
+        "word": "counter"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "counter%1:06:03::",
+    "meaningZhTW": "計數籌碼；棋子",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 4,
+        "word": "counter"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "counter%1:06:01::",
+    "meaningZhTW": "計數器",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 4,
+        "word": "counter"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "insurance%1:21:02::",
+    "meaningZhTW": "保險；損失補償保障",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 4,
+        "word": "insurance"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "insurance%1:10:00::",
+    "meaningZhTW": "保險單；保險契約",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 4,
+        "word": "insurance"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "insurance%1:26:00::",
+    "meaningZhTW": "保障；防範未來損失的措施",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 4,
+        "word": "insurance"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "motivation%1:03:00::",
+    "meaningZhTW": "動機；驅力",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 4,
+        "word": "motivation"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "motivation%1:26:00::",
+    "meaningZhTW": "積極性；受激勵的狀態",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 4,
+        "word": "motivation"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "motivation%1:04:00::",
+    "meaningZhTW": "激勵；鼓舞（行為）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 4,
+        "word": "motivation"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "option%1:21:00::",
+    "meaningZhTW": "選擇權（金融／契約）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 4,
+        "word": "option"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "option%1:09:00::",
+    "meaningZhTW": "選項；可選擇的事物",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 4,
+        "word": "option"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "option%1:04:00::",
+    "meaningZhTW": "選擇；選取（行為）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 4,
+        "word": "option"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "submarine%1:06:00::",
+    "meaningZhTW": "潛水艇；潛艦",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 4,
+        "word": "submarine"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "submarine%1:13:00::",
+    "meaningZhTW": "潛艇堡；長條三明治（美式）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 4,
+        "word": "submarine"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "virus%1:05:00::",
+    "meaningZhTW": "病毒（生物／醫學）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 4,
+        "word": "virus"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "virus%1:26:00::",
+    "meaningZhTW": "禍害；有害影響（比喻）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 4,
+        "word": "virus"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "virus%1:10:00::",
+    "meaningZhTW": "電腦病毒",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 4,
+        "word": "virus"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "auction%1:04:01::",
+    "meaningZhTW": "競叫橋牌（舊式橋牌）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 5,
+        "word": "auction"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "auction%1:04:00::",
+    "meaningZhTW": "拍賣；公開競標",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 5,
+        "word": "auction"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "confession%1:10:00::",
+    "meaningZhTW": "坦白；供認；認錯",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 5,
+        "word": "confession"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "confession%1:10:01::",
+    "meaningZhTW": "認罪書；書面供詞",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 5,
+        "word": "confession"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "confession%1:04:00::",
+    "meaningZhTW": "告解；懺悔（天主教）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 5,
+        "word": "confession"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "hockey%1:04:00::",
+    "meaningZhTW": "草地曲棍球",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 5,
+        "word": "hockey"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "hockey%1:04:01::",
+    "meaningZhTW": "冰上曲棍球；冰球",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 5,
+        "word": "hockey"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "mandate%1:10:00::",
+    "meaningZhTW": "正式命令；授權文件",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 5,
+        "word": "mandate"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "mandate%1:15:00::",
+    "meaningZhTW": "委任統治地；託管地（歷史）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 5,
+        "word": "mandate"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "mandate%1:04:00::",
+    "meaningZhTW": "民意授權；選舉授權",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 5,
+        "word": "mandate"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "marine%3:01:00::",
+    "meaningZhTW": "海洋的",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 5,
+        "word": "marine"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "marine%3:01:02::",
+    "meaningZhTW": "船舶的；航運的；航海的",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 5,
+        "word": "marine"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "marine%3:01:01::",
+    "meaningZhTW": "海軍陸戰隊的",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 5,
+        "word": "marine"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "motive%1:03:00::",
+    "meaningZhTW": "動機；原因",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 5,
+        "word": "motive"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "motive%1:10:00::",
+    "meaningZhTW": "音樂動機；主題（音樂）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 5,
+        "word": "motive"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "motive%1:06:00::",
+    "meaningZhTW": "圖案；紋飾（建築／裝飾）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 5,
+        "word": "motive"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "radiation%1:19:00::",
+    "meaningZhTW": "輻射；放射能量",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 5,
+        "word": "radiation"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "radiation%1:04:00::",
+    "meaningZhTW": "放射；向外擴散",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 5,
+        "word": "radiation"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "radiation%1:26:00::",
+    "meaningZhTW": "輻射病；放射線病",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 5,
+        "word": "radiation"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "rib%1:06:00::",
+    "meaningZhTW": "肋狀支架；肋材",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 5,
+        "word": "rib"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "rib%1:08:01::",
+    "meaningZhTW": "肋骨",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 5,
+        "word": "rib"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "rib%1:13:00::",
+    "meaningZhTW": "帶骨肋排；肋肉",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 5,
+        "word": "rib"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "server%1:18:01::",
+    "meaningZhTW": "發球者（球類運動）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 5,
+        "word": "server"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "server%1:06:01::",
+    "meaningZhTW": "伺服器（資訊）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 5,
+        "word": "server"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "vein%1:08:00::",
+    "meaningZhTW": "靜脈",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 5,
+        "word": "vein"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "vein%1:10:00::",
+    "meaningZhTW": "風格；方式；調子",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 5,
+        "word": "vein"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "vein%1:20:00::",
+    "meaningZhTW": "葉脈；葉片脈絡",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 5,
+        "word": "vein"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "addiction%1:26:00::",
+    "meaningZhTW": "成癮；依賴",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 6,
+        "word": "addiction"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "addiction%1:12:00::",
+    "meaningZhTW": "強烈渴望；癮",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 6,
+        "word": "addiction"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "addiction%1:04:00::",
+    "meaningZhTW": "判給；交付（羅馬法）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 6,
+        "word": "addiction"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "nickel%1:27:00::",
+    "meaningZhTW": "鎳（金屬）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 6,
+        "word": "nickel"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "nickel%1:21:00::",
+    "meaningZhTW": "五美分硬幣",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 6,
+        "word": "nickel"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "nickel%1:21:01::",
+    "meaningZhTW": "五美元份量的毒品（俚語）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 6,
+        "word": "nickel"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "parliament%1:14:00::",
+    "meaningZhTW": "國會；議會",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 6,
+        "word": "parliament"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "parliament%1:04:00::",
+    "meaningZhTW": "以七點牌起手的接龍紙牌遊戲",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 6,
+        "word": "parliament"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "plague%1:26:00::",
+    "meaningZhTW": "鼠疫",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 6,
+        "word": "plague"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "plague%1:26:01::",
+    "meaningZhTW": "瘟疫；致命流行病",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 6,
+        "word": "plague"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "plague%1:14:00::",
+    "meaningZhTW": "蟲害；蟲群",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 6,
+        "word": "plague"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "tornado%1:19:00::",
+    "meaningZhTW": "龍捲風",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 6,
+        "word": "tornado"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  },
+  {
+    "senseId": "tornado%1:06:00::",
+    "meaningZhTW": "強效純化古柯鹼（毒品俚語）",
+    "status": "verified",
+    "targets": [
+      {
+        "level": 6,
+        "word": "tornado"
+      }
+    ],
+    "source": "final-human-review",
+    "sourceBatch": "final",
+    "reviewDecision": "KEEP_SPLIT"
+  }
+]

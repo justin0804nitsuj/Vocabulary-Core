@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import path from 'node:path';
+import { CORE_ROOT, loadCanonical, readJson, sha256, stableStringify } from './io.mjs';
+import { validateCanonical } from './validate.mjs';
+const model = loadCanonical(), validation = validateCanonical(model);
+const baseline = readJson(path.join(CORE_ROOT, 'reports/phase-c-baseline.json'));
+assert.equal(sha256(stableStringify(model)), baseline.dictionaryHash);
+assert.equal(validation.words, 6012); assert.equal(validation.uniqueRawSenses, 28540);
+assert.equal(validation.rawSenseOccurrences, 28562); assert.equal(validation.translations, 28562);
+console.log(JSON.stringify({ validate: 'PASS', dictionaryHash: baseline.dictionaryHash, ...validation }, null, 2));

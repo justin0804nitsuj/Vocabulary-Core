@@ -1,0 +1,22 @@
+{
+  "name": "vocabulary-core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    "./resolver": "./src/resolveDefinitions.js",
+    "./vocabapp": "./dist/vocabapp/index.js",
+    "./knowledge-king": "./dist/knowledge-king/index.js",
+    "./manifest": "./dist/manifest.json"
+  },
+  "scripts": {
+    "build": "node scripts/build-release.mjs",
+    "export": "node scripts/build-release.mjs",
+    "validate": "node scripts/validate-release.mjs",
+    "test": "node scripts/test-release.mjs",
+    "lint": "node scripts/check-runtime.mjs"
+  }
+}
