@@ -1,4 +1,4 @@
-# Vocabulary Core 0.1.0
+# Vocabulary Core 0.1.1
 
 The shared vocabulary source for VocabApp / Lexicon Adventure and Knowledge King.
 
@@ -31,11 +31,11 @@ canonical contains words, senses, word-senses, translations/zh-TW, learner-prior
 
 Canonical schema: core-canonical-1. Manifest: core-manifest-1. Resolver: core-candidate-b1. VocabApp export: vocabapp-candidate-2. Knowledge King export: knowledge-king-provisional-1, compatibilityVerified=false.
 
-The release manifest vocabularyVersion is 0.1.0. Its sourceRevision is a content-addressed digest of this repository's canonical/source/build inputs; canonicalSourceRevision preserves the original verified input history. This needs no Git installation or parent checkout at build time.
+The release manifest vocabularyVersion is 0.1.1. Its sourceRevision is a content-addressed digest of this repository's canonical/source/build inputs; canonicalSourceRevision preserves the original verified input history. This needs no Git installation or parent checkout at build time.
 
-The Phase C payload includes frozen candidate metadata. It remains byte-identical, including its old candidate version label, because changing it would change the required Phase C payload hash. Release consumers should read 0.1.0 from dist/manifest.json. Payload CANDIDATE_METADATA describes the frozen compatibility snapshot, not the external release version. No hash is redefined or copied over different payload bytes.
+The Phase C payload includes frozen candidate metadata. The 0.1.0 hashes remain frozen as historical evidence; 0.1.1 explicitly permits only the reviewed three-word pilot delta. Current payload metadata describes the current canonical content and is covered by its real payload hash. Release consumers should read the current version from dist/manifest.json. Payload CANDIDATE_METADATA describes canonical payload identity, not the external release version. No hash is redefined or copied over different payload bytes.
 
-dictionaryHash hashes the parsed normalized canonical model, including its original provenance. Each payloadHash covers the actual emitted adapter/data/runtime or records/schema. External release-envelope metadata is outside those payload hashes. reports/phase-c-baseline.json pins all three original hashes, and builds stop on any discrepancy.
+dictionaryHash hashes the parsed normalized canonical model, including its original provenance. Each payloadHash covers the actual emitted adapter/data/runtime or records/schema. External release-envelope metadata is outside those payload hashes. reports/phase-c-baseline.json retains the original hashes. reports/releases/0.1.1.json pins the new reviewed hashes; builds reject any unexplained canonical delta or release-hash discrepancy.
 
 ## Translation status and provenance
 
@@ -43,8 +43,16 @@ Statuses remain verified, ai_reviewed, generated, fallback and pending. A verifi
 
 Definitions retain evidence, raw sense IDs, source-sense membership and rejected-override audit metadata. Portable CSV/JSON evidence is verified offline. Historical provenance filenames referring to an App source are logical audit references, never runtime file dependencies.
 
-The preserved default is the base-word fallback. Cell's default stays 單元; its ordered Primary definitions remain 細胞 / 電池 / 牢房. Cookie, queen, typhoon and the other known-quality issues remain unchanged. No deferred AI/human review tasks are completed by extraction.
+The preserved default is the base-word fallback. Cell's default stays 單元; its ordered Primary definitions remain 細胞 / 電池 / 牢房. G1 reviews all 14 cookie/queen/typhoon senses and their three base glosses as ai_reviewed, never human verified. Raw sense IDs, Primary/Secondary assignments and raw ordering are unchanged; cookie/queen's old semantically collapsed groups split under the unchanged grouping policy. Other 6009 words and deferred issues are unchanged.
 
 ## License and attribution
 
 OEWN source edition is 2025. Retain both Open English WordNet and Princeton WordNet attribution and notices in LICENSES and docs/WORDNET_ATTRIBUTION.md. The dictionary license is not an Expo/UI software license. The App's Expo template license and UI files were not copied. This private extraction does not invent a new license grant for project-specific code or Chinese translation contributions. See LICENSE and docs/ATTRIBUTION_SCOPE.md.
+
+## G1 quality pilot
+
+Canonical review evidence is canonical/provenance/files/zhTW-quality-pilot.json. Each exact word/sense decision records English definition, POS, assignment/order, previous/new text, reason and ai_reviewed status. Original generated inputs and historical review files remain intact. The frozen reconstruction in reports/zhTW-quality-pilot-baseline.json cryptographically anchors all non-pilot data to the 0.1.0 dictionary; negative probes reject off-scope text, status spoofing, identity/order and extra-field changes. No runtime source/policy or schema changed.
+
+The existing metrics universes remain intact: verifiedCanonicalRecordCount stays 0, human-verified raw targets stay 313; AI-reviewed counts advance only for the 14 exact reviewed targets. Base edits have AI audit evidence but the unchanged base-selection policy still emits fallback metadata.
+
+reports/zhTW-quality-pilot.json reports expected changes, zero unexpected changes, other-6009 parity and both exports. App repos are untouched. Current Knowledge King sync guards/profile are tied to 0.1.0/F1 semantics; a later authorized App integration must retire stale pilot overrides and rebaseline the intended quality changes. This Core release alone does not claim the existing Apps have synced.

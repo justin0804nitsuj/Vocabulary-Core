@@ -1,0 +1,577 @@
+{
+  "result": "PASS",
+  "baselineCommit": "d7759c744ffa0f74bef001469dffdcabc7764d60",
+  "EXPECTED_CHANGE": [
+    {
+      "kind": "base",
+      "wordId": "cookie-190",
+      "senseId": null,
+      "assignment": null,
+      "order": null,
+      "englishDefinition": "Word-wide learner base gloss; individual WordNet senses are reviewed separately.",
+      "partOfSpeech": "n.",
+      "before": "餅幹",
+      "after": "餅乾",
+      "previousStatus": "fallback",
+      "status": "ai_reviewed",
+      "humanApproved": false,
+      "reason": "Taiwan food orthography; do not propagate the food gloss to person/computing senses."
+    },
+    {
+      "kind": "sense",
+      "wordId": "cookie-190",
+      "senseId": "cookie%1:13:00::",
+      "assignment": "primary",
+      "order": 0,
+      "englishDefinition": "any of various small flat sweet cakes",
+      "partOfSpeech": "n",
+      "before": "餅幹",
+      "after": "餅乾",
+      "previousStatus": "generated",
+      "status": "ai_reviewed",
+      "humanApproved": false,
+      "reason": "Food: small flat sweet cakes; Taiwan spelling 餅乾."
+    },
+    {
+      "kind": "sense",
+      "wordId": "cookie-190",
+      "senseId": "cookie%1:18:00::",
+      "assignment": "primary",
+      "order": 1,
+      "englishDefinition": "the cook on a ranch or at a camp",
+      "partOfSpeech": "n",
+      "before": "餅幹",
+      "after": "牧場或營地的廚師",
+      "previousStatus": "generated",
+      "status": "ai_reviewed",
+      "humanApproved": false,
+      "reason": "Person: a ranch/camp cook, not a baked food."
+    },
+    {
+      "kind": "sense",
+      "wordId": "cookie-190",
+      "senseId": "cookie%1:10:00::",
+      "assignment": "primary",
+      "order": 2,
+      "englishDefinition": "a short line of text that a web site puts on your computer's hard drive when you access the web site",
+      "partOfSpeech": "n",
+      "before": "餅幹",
+      "after": "Cookie（網站儲存在使用者電腦的文字資料）",
+      "previousStatus": "generated",
+      "status": "ai_reviewed",
+      "humanApproved": false,
+      "reason": "Computing: a website-stored text record, not food."
+    },
+    {
+      "kind": "base",
+      "wordId": "queen-687",
+      "senseId": null,
+      "assignment": null,
+      "order": null,
+      "englishDefinition": "Word-wide learner base gloss; individual WordNet senses are reviewed separately.",
+      "partOfSpeech": "n.",
+      "before": "王後",
+      "after": "女王；王后",
+      "previousStatus": "fallback",
+      "status": "ai_reviewed",
+      "humanApproved": false,
+      "reason": "Word-wide learner gloss distinguishes sovereign and consort; individual senses below are reviewed independently."
+    },
+    {
+      "kind": "sense",
+      "wordId": "queen-687",
+      "senseId": "queen%1:05:01::",
+      "assignment": "primary",
+      "order": 0,
+      "englishDefinition": "the only fertile female in a colony of social insects such as bees and ants and termites; its function is to lay eggs",
+      "partOfSpeech": "n",
+      "before": "王後",
+      "after": "蜂后；蟻后等群居昆蟲的繁殖雌體",
+      "previousStatus": "generated",
+      "status": "ai_reviewed",
+      "humanApproved": false,
+      "reason": "Animal: reproductive female of a social-insect colony, not a sovereign or consort."
+    },
+    {
+      "kind": "sense",
+      "wordId": "queen-687",
+      "senseId": "queen%1:18:00::",
+      "assignment": "primary",
+      "order": 1,
+      "englishDefinition": "a female sovereign ruler",
+      "partOfSpeech": "n",
+      "before": "王後",
+      "after": "女王",
+      "previousStatus": "generated",
+      "status": "ai_reviewed",
+      "humanApproved": false,
+      "reason": "Female sovereign ruler; distinguish from the wife/widow of a king."
+    },
+    {
+      "kind": "sense",
+      "wordId": "queen-687",
+      "senseId": "queen%1:18:01::",
+      "assignment": "primary",
+      "order": 2,
+      "englishDefinition": "the wife or widow of a king",
+      "partOfSpeech": "n",
+      "before": "王後",
+      "after": "王后（國王的妻子或遺孀）",
+      "previousStatus": "generated",
+      "status": "ai_reviewed",
+      "humanApproved": false,
+      "reason": "Consort/dowager sense explicitly includes wife or widow; not a female sovereign."
+    },
+    {
+      "kind": "sense",
+      "wordId": "queen-687",
+      "senseId": "queen%1:18:04::",
+      "assignment": "secondary",
+      "order": 0,
+      "englishDefinition": "something personified as a woman who is considered the best or most important of her kind",
+      "partOfSpeech": "n",
+      "before": null,
+      "after": "同類中的翹楚（女性擬人稱呼）",
+      "previousStatus": "pending",
+      "status": "ai_reviewed",
+      "humanApproved": false,
+      "reason": "Metaphorical personification of the best/most important of its kind."
+    },
+    {
+      "kind": "sense",
+      "wordId": "queen-687",
+      "senseId": "queen%1:18:02::",
+      "assignment": "secondary",
+      "order": 1,
+      "englishDefinition": "offensive term for a homosexual man",
+      "partOfSpeech": "n",
+      "before": null,
+      "after": "男同性戀者（貶稱）",
+      "previousStatus": "pending",
+      "status": "ai_reviewed",
+      "humanApproved": false,
+      "reason": "Metalinguistic gloss retains the offensive register in the source definition; remains Secondary."
+    },
+    {
+      "kind": "sense",
+      "wordId": "queen-687",
+      "senseId": "queen%1:06:01::",
+      "assignment": "secondary",
+      "order": 2,
+      "englishDefinition": "one of four face cards in a deck bearing a picture of a queen",
+      "partOfSpeech": "n",
+      "before": null,
+      "after": "Q牌（撲克牌）",
+      "previousStatus": "pending",
+      "status": "ai_reviewed",
+      "humanApproved": false,
+      "reason": "Playing-card face card, not a monarch or chess piece."
+    },
+    {
+      "kind": "sense",
+      "wordId": "queen-687",
+      "senseId": "queen%1:06:00::",
+      "assignment": "secondary",
+      "order": 3,
+      "englishDefinition": "(chess) the most powerful piece",
+      "partOfSpeech": "n",
+      "before": null,
+      "after": "后（西洋棋棋子）",
+      "previousStatus": "pending",
+      "status": "ai_reviewed",
+      "humanApproved": false,
+      "reason": "Chess piece, distinct from the playing-card Q."
+    },
+    {
+      "kind": "sense",
+      "wordId": "queen-687",
+      "senseId": "queen%1:05:02::",
+      "assignment": "secondary",
+      "order": 4,
+      "englishDefinition": "an especially large mole rat and the only member of a colony of naked mole rats to bear offspring which are sired by only a few males",
+      "partOfSpeech": "n",
+      "before": null,
+      "after": "裸鼴鼠群體中的繁殖雌體",
+      "previousStatus": "pending",
+      "status": "ai_reviewed",
+      "humanApproved": false,
+      "reason": "Naked-mole-rat reproductive female, distinct from insect queen."
+    },
+    {
+      "kind": "sense",
+      "wordId": "queen-687",
+      "senseId": "queen%1:05:03::",
+      "assignment": "secondary",
+      "order": 5,
+      "englishDefinition": "female cat",
+      "partOfSpeech": "n",
+      "before": null,
+      "after": "母貓",
+      "previousStatus": "pending",
+      "status": "ai_reviewed",
+      "humanApproved": false,
+      "reason": "Female-cat sense; no sovereign/consort gloss."
+    },
+    {
+      "kind": "sense",
+      "wordId": "queen-687",
+      "senseId": "queen%1:18:05::",
+      "assignment": "secondary",
+      "order": 6,
+      "englishDefinition": "a female competitor who holds a preeminent position",
+      "partOfSpeech": "n",
+      "before": null,
+      "after": "頂尖女選手",
+      "previousStatus": "pending",
+      "status": "ai_reviewed",
+      "humanApproved": false,
+      "reason": "Preeminent female competitor; does not require an explicitly won championship."
+    },
+    {
+      "kind": "base",
+      "wordId": "typhoon-1937",
+      "senseId": null,
+      "assignment": null,
+      "order": null,
+      "englishDefinition": "Word-wide learner base gloss; individual WordNet senses are reviewed separately.",
+      "partOfSpeech": "n.",
+      "before": "臺風",
+      "after": "颱風",
+      "previousStatus": "fallback",
+      "status": "ai_reviewed",
+      "humanApproved": false,
+      "reason": "Taiwan meteorological spelling for the existing tropical-cyclone sense, not a global 臺 replacement."
+    },
+    {
+      "kind": "sense",
+      "wordId": "typhoon-1937",
+      "senseId": "typhoon%1:19:00::",
+      "assignment": "primary",
+      "order": 0,
+      "englishDefinition": "a tropical cyclone occurring in the western Pacific or Indian oceans",
+      "partOfSpeech": "n",
+      "before": "臺風",
+      "after": "颱風",
+      "previousStatus": "generated",
+      "status": "ai_reviewed",
+      "humanApproved": false,
+      "reason": "Existing meteorological tropical-cyclone sense; standard Taiwan spelling."
+    }
+  ],
+  "UNEXPECTED_CHANGE": [],
+  "unexpectedChangesCount": 0,
+  "nonPilotLearnerWordsUnchanged": 6009,
+  "identities": {
+    "words": 6012,
+    "uniqueRawSenses": 28540,
+    "relationships": 28562,
+    "wordIds": "PASS",
+    "senseIds": "PASS",
+    "relationshipsUnchanged": "PASS",
+    "rawPrimarySecondaryOrdering": "PASS"
+  },
+  "expectedLearnerGroupSplits": [
+    {
+      "wordId": "cookie-190",
+      "beforePrimary": 1,
+      "afterPrimary": 3
+    },
+    {
+      "wordId": "queen-687",
+      "beforePrimary": 1,
+      "afterPrimary": 3
+    },
+    {
+      "wordId": "typhoon-1937",
+      "beforePrimary": 1,
+      "afterPrimary": 1
+    }
+  ],
+  "vocabAppExpectedPrimary": [
+    {
+      "wordId": "cookie-190",
+      "baseMeaning": "餅乾",
+      "primary": [
+        {
+          "senseId": "cookie%1:13:00::",
+          "sourceSenseIds": [
+            "cookie%1:13:00::"
+          ],
+          "meaningZhTW": "餅乾",
+          "status": "ai_reviewed"
+        },
+        {
+          "senseId": "cookie%1:18:00::",
+          "sourceSenseIds": [
+            "cookie%1:18:00::"
+          ],
+          "meaningZhTW": "牧場或營地的廚師",
+          "status": "ai_reviewed"
+        },
+        {
+          "senseId": "cookie%1:10:00::",
+          "sourceSenseIds": [
+            "cookie%1:10:00::"
+          ],
+          "meaningZhTW": "Cookie（網站儲存在使用者電腦的文字資料）",
+          "status": "ai_reviewed"
+        }
+      ]
+    },
+    {
+      "wordId": "queen-687",
+      "baseMeaning": "女王；王后",
+      "primary": [
+        {
+          "senseId": "queen%1:05:01::",
+          "sourceSenseIds": [
+            "queen%1:05:01::"
+          ],
+          "meaningZhTW": "蜂后；蟻后等群居昆蟲的繁殖雌體",
+          "status": "ai_reviewed"
+        },
+        {
+          "senseId": "queen%1:18:00::",
+          "sourceSenseIds": [
+            "queen%1:18:00::"
+          ],
+          "meaningZhTW": "女王",
+          "status": "ai_reviewed"
+        },
+        {
+          "senseId": "queen%1:18:01::",
+          "sourceSenseIds": [
+            "queen%1:18:01::"
+          ],
+          "meaningZhTW": "王后（國王的妻子或遺孀）",
+          "status": "ai_reviewed"
+        }
+      ]
+    },
+    {
+      "wordId": "typhoon-1937",
+      "baseMeaning": "颱風",
+      "primary": [
+        {
+          "senseId": "typhoon%1:19:00::",
+          "sourceSenseIds": [
+            "typhoon%1:19:00::"
+          ],
+          "meaningZhTW": "颱風",
+          "status": "ai_reviewed"
+        }
+      ]
+    }
+  ],
+  "metricsBefore": {
+    "wordCount": 6012,
+    "runtimeRawSenseCount": 28562,
+    "verifiedRawSenseCount": 313,
+    "aiReviewedRawSenseCount": 347,
+    "reviewedSemanticCount": 658,
+    "reviewedTargetCount": 660,
+    "verifiedCanonicalRecordCount": 0,
+    "claimedVerifiedCanonicalRecordCount": 120,
+    "runtimeResolvedDefinitionCount": 18061,
+    "sourceOverrideCount": 1903,
+    "sourceAutoDifferentiatedCount": 1030,
+    "runtimeAuthoritativeAutoDifferentiatedCount": 0,
+    "pendingRawSenseCount": 10501,
+    "placeholderSourceCount": 574,
+    "placeholderRuntimeCount": 0
+  },
+  "metricsAfter": {
+    "wordCount": 6012,
+    "runtimeRawSenseCount": 28562,
+    "verifiedRawSenseCount": 313,
+    "aiReviewedRawSenseCount": 361,
+    "reviewedSemanticCount": 672,
+    "reviewedTargetCount": 674,
+    "verifiedCanonicalRecordCount": 0,
+    "claimedVerifiedCanonicalRecordCount": 120,
+    "runtimeResolvedDefinitionCount": 18068,
+    "sourceOverrideCount": 1903,
+    "sourceAutoDifferentiatedCount": 1030,
+    "runtimeAuthoritativeAutoDifferentiatedCount": 0,
+    "pendingRawSenseCount": 10494,
+    "placeholderSourceCount": 574,
+    "placeholderRuntimeCount": 0
+  },
+  "schemasChanged": false,
+  "baseStatusNote": "Base audit status is ai_reviewed; unchanged exporter/base policy still reports selection as fallback, never human verified.",
+  "negativeProbes": [
+    {
+      "name": "non-pilot text",
+      "result": "PASS"
+    },
+    {
+      "name": "pilot status spoof",
+      "result": "PASS"
+    },
+    {
+      "name": "raw sense edit",
+      "result": "PASS"
+    },
+    {
+      "name": "primary order",
+      "result": "PASS"
+    },
+    {
+      "name": "unexpected pilot field",
+      "result": "PASS"
+    }
+  ],
+  "vocabularyVersion": "0.1.1",
+  "hashes": {
+    "dictionaryHash": "13f8d3d86c82b3b0c23cc8d6495eea7cfe7f5c1857aa893531a76bca40bceffd",
+    "vocabAppPayloadHash": "129a56515f639223eb51a98c56faff133bf4f4b0d2c039b2d3ee8423e612a229",
+    "knowledgeKingPayloadHash": "dd21199eb11bf944b7900f27c0ff4a54e8d62ebc6b50d540079e17cc4012eaa4"
+  },
+  "deterministic": {
+    "dictionaryHash": "PASS",
+    "vocabappPayloadHash": "PASS",
+    "knowledgeKingPayloadHash": "PASS",
+    "bytesExceptManifest": "PASS",
+    "sourceRevision": "PASS",
+    "differentGeneratedAtTested": true,
+    "comparedExportFiles": 13
+  },
+  "exportsVerified": true,
+  "appsModified": false,
+  "READY_TO_SYNC_BOTH_APPS": false,
+  "readinessReason": "Both Core exports and their consumer data contracts pass; unmodified Apps remain pinned/frozen at 0.1.0, and KK needs a separately authorized version/profile/baseline update before real sync.",
+  "release": {
+    "vocabularyVersion": "0.1.1",
+    "dictionaryHash": "13f8d3d86c82b3b0c23cc8d6495eea7cfe7f5c1857aa893531a76bca40bceffd",
+    "vocabAppPayloadHash": "129a56515f639223eb51a98c56faff133bf4f4b0d2c039b2d3ee8423e612a229",
+    "knowledgeKingPayloadHash": "dd21199eb11bf944b7900f27c0ff4a54e8d62ebc6b50d540079e17cc4012eaa4",
+    "sourceRevision": {
+      "schemaVersion": "external-source-revision-1",
+      "kind": "content-addressed",
+      "revision": "sha256:19f64daac75a20244f51c0845dc3e76efa2fe5a708f588232ed3e4754c4196af",
+      "scope": "canonical bytes, LF-normalized src/scripts, package/lock, frozen Phase C and reviewed release/pilot contracts",
+      "phaseCCheckpoint": "62fb222d219fccf7df9c961a543465c28521bdc8"
+    },
+    "schemas": {
+      "canonical": "core-canonical-1",
+      "manifest": "core-manifest-1",
+      "vocabapp": "vocabapp-candidate-2",
+      "knowledgeKing": "knowledge-king-provisional-1"
+    }
+  },
+  "normalBuildDeterminism": {
+    "result": "PASS",
+    "sourceDateEpochFixed": true,
+    "allDistBytesIdentical": true,
+    "before": {
+      "knowledge-king/data.js": "4c089a4de77e9cf39816619b8f057846c30c2d84fb3cbdeada94cf34a9d28b76",
+      "knowledge-king/index.js": "36975baa5e110626c9991e350c7926b7e96a78161f7daef2acc7b6b441039d06",
+      "knowledge-king/package.json": "89c47db7851f89caec72da4f215ebc21cf1e294aeef3b45d2583562d846ab035",
+      "knowledge-king/schema.json": "fa1e6c622621d0f3e6fb507cfac91eaa49425ceff161e6a7a099afb217c02d1f",
+      "knowledge-king/words.json": "922927163590a2432f244559ea2b2e26259293ac2ad9982b2976217d6c28cffc",
+      "manifest.json": "c4544c45d54b857461593ba6f6bb8a0d2a54e7dad003ed173482ea77f61f0fcb",
+      "vocabapp/data.js": "c842e985f0ddfef1d5a9022fca2d97dd5740f67a46d66466511344b898c0245b",
+      "vocabapp/index.js": "9dfe815c98ab3222b0d27b7f5e690140c8f9e3a5ebf6eb3ceac58027fe24c181",
+      "vocabapp/package.json": "89c47db7851f89caec72da4f215ebc21cf1e294aeef3b45d2583562d846ab035",
+      "vocabapp/runtime/exporters/vocabappRuntime.js": "8a5fb6b5cf2c0392560e95f032c4d040ba5a1b31a990eae5b9ac624388855259",
+      "vocabapp/runtime/learnerDefinitions.js": "8d9e2b5f66e9e422f96da12c9ae22f3d3ec115a04d491d5a44b9c6f740505302",
+      "vocabapp/runtime/resolveDefinitions.js": "697e76c35cd5a7fd218dd9135f603704061a2de5c16587ad19402c6e1223ae3e",
+      "vocabapp/runtime/translationPolicy.js": "1d94b1efc2daf9957d7dc93210f6712739ef1ac44036e44e6336862e11d0f717",
+      "vocabapp/words.json": "7195cf02d6caee2857c45423cbeb6238a10e36e70a202df78afc696bffe21bdc"
+    },
+    "after": {
+      "knowledge-king/data.js": "4c089a4de77e9cf39816619b8f057846c30c2d84fb3cbdeada94cf34a9d28b76",
+      "knowledge-king/index.js": "36975baa5e110626c9991e350c7926b7e96a78161f7daef2acc7b6b441039d06",
+      "knowledge-king/package.json": "89c47db7851f89caec72da4f215ebc21cf1e294aeef3b45d2583562d846ab035",
+      "knowledge-king/schema.json": "fa1e6c622621d0f3e6fb507cfac91eaa49425ceff161e6a7a099afb217c02d1f",
+      "knowledge-king/words.json": "922927163590a2432f244559ea2b2e26259293ac2ad9982b2976217d6c28cffc",
+      "manifest.json": "c4544c45d54b857461593ba6f6bb8a0d2a54e7dad003ed173482ea77f61f0fcb",
+      "vocabapp/data.js": "c842e985f0ddfef1d5a9022fca2d97dd5740f67a46d66466511344b898c0245b",
+      "vocabapp/index.js": "9dfe815c98ab3222b0d27b7f5e690140c8f9e3a5ebf6eb3ceac58027fe24c181",
+      "vocabapp/package.json": "89c47db7851f89caec72da4f215ebc21cf1e294aeef3b45d2583562d846ab035",
+      "vocabapp/runtime/exporters/vocabappRuntime.js": "8a5fb6b5cf2c0392560e95f032c4d040ba5a1b31a990eae5b9ac624388855259",
+      "vocabapp/runtime/learnerDefinitions.js": "8d9e2b5f66e9e422f96da12c9ae22f3d3ec115a04d491d5a44b9c6f740505302",
+      "vocabapp/runtime/resolveDefinitions.js": "697e76c35cd5a7fd218dd9135f603704061a2de5c16587ad19402c6e1223ae3e",
+      "vocabapp/runtime/translationPolicy.js": "1d94b1efc2daf9957d7dc93210f6712739ef1ac44036e44e6336862e11d0f717",
+      "vocabapp/words.json": "7195cf02d6caee2857c45423cbeb6238a10e36e70a202df78afc696bffe21bdc"
+    }
+  },
+  "commandReceipts": [
+    {
+      "name": "build-initial",
+      "command": "npm run build",
+      "exitCode": 0,
+      "signal": null,
+      "error": null,
+      "outputSha256": "1843587b80723d8a3fd8239411758f5a46df78753f970e37769c8583b0d4b527",
+      "log": "C:\\Users\\justi\\.codex\\visualizations\\2026\\10\\15\\01a13f1d-cbef-7412-a651-d03f03844a60\\phase-g1-build-initial.log",
+      "tail": "\n> vocabulary-core@0.1.1 build\n> node scripts/build-release.mjs\n\n{\n  \"manifest\": {\n    \"vocabularyVersion\": \"0.1.1\",\n    \"schemaVersion\": \"core-manifest-1\",\n    \"wordCount\": 6012,\n    \"levelCounts\": {\n      \"1\": 1002,\n      \"2\": 1002,\n      \"3\": 1002,\n      \"4\": 1002,\n      \"5\": 1002,\n      \"6\": 1002\n    },\n    \"dictionaryHash\": \"13f8d3d86c82b3b0c23cc8d6495eea7cfe7f5c1857aa893531a76bca40bceffd\",\n    \"generatedAt\": \"2026-10-18T00:00:00.000Z\",\n    \"sourceRevision\": {\n      \"schemaVersion\": \"external-source-revision-1\",\n      \"kind\": \"content-addressed\",\n      \"revision\": \"sha256:19f64daac75a20244f51c0845dc3e76efa2fe5a708f588232ed3e4754c4196af\",\n      \"scope\": \"canonical bytes, LF-normalized src/scripts, package/lock, frozen Phase C and reviewed release/pilot contracts\",\n      \"phaseCCheckpoint\": \"62fb222d219fccf7df9c961a543465c28521bdc8\"\n    },\n    \"resolverVersion\": \"core-candidate-b1\",\n    \"exports\": {\n      \"vocabapp\": {\n        \"schemaVersion\": \"vocabapp-candidate-2\",\n        \"payloadHash\": \"129a56515f639223eb51a98c56faff133bf4f4b0d2c039b2d3ee8423e612a229\"\n      },\n      \"knowledge-king\": {\n        \"schemaVersion\": \"knowledge-king-provisional-1\",\n        \"payloadHash\": \"dd21199eb11bf944b7900f27c0ff4a54e8d62ebc6b50d540079e17cc4012eaa4\",\n        \"compatibilityVerified\": false\n      }\n    },\n    \"canonicalSourceRevision\": {\n      \"gitCommit\": \"b451ad3dd1293a873a29bd0e95a080ce78739e57\",\n      \"inputContentHash\": \"9545a2bb317ad585a5d03c8148b4ac640746af3c77a716c55b013f827e58ac97\",\n      \"dirtyInputPaths\": [\n        \"src/data/wordDefinitionsZhTW_L4.js\"\n      ],\n      \"basis\": \"Verified working-tree runtime; includes existing dirty source snapshot, not an assertion of a clean HEAD.\"\n    },\n    \"compatibilityMetadata\": {\n      \"frozenPayloadVocabularyVersion\": \"0.0.0-candidate.ed32ab43f43d\",\n      \"policy\": \"0.1.1 is an explicit reviewed pilot delta from frozen 0.1.0; emitted payload hashes cover the new bytes. The release manifest is authoritative for vocabularyVersion.\"\n    }\n  },\n  \"validation\": {\n    \"words\": 6012,\n    \"uniqueRawSenses\": 28540,\n    \"rawSenseOccurrences\": 28562,\n    \"translations\": 28562,\n    \"primaryLearnerDefinitions\": 8556,\n    \"secondaryLearnerDefinitions\": 10504,\n    \"statusCounts\": {\n      \"verified\": 313,\n      \"ai_reviewed\": 361,\n      \"generated\": 17389,\n      \"fallback\": 5,\n      \"pending\": 10494\n    },\n    \"runtimePlaceholders\": 0,\n    \"verifiedCanonicalRecordCount\": 0,\n    \"claimedVerifiedCanonicalRecordCount\": 120,\n    \"identities\": {\n      \"schemaVersion\": \"b0-1\",\n      \"wordCount\": 6012,\n      \"sourceEdition\": \"2025\",\n      \"wordIdsHash\": \"65e738196d55dd11f388e2b5a90b16bd2fd98148c16c68992879b3d1db2aa136\",\n      \"senseRelationshipsHash\": \"ab358688478b82b2250e9b4c1508688ab3ffe2d765761d0cfd69e5122d1c3996\"\n    }\n  }\n}\n"
+    },
+    {
+      "name": "validate",
+      "command": "npm run validate",
+      "exitCode": 0,
+      "signal": null,
+      "error": null,
+      "outputSha256": "bb02f55a87c3c30931c36a8ffc45e1a9b2402acafe00c40ece29f9c86ab1be4d",
+      "log": "C:\\Users\\justi\\.codex\\visualizations\\2026\\10\\15\\01a13f1d-cbef-7412-a651-d03f03844a60\\phase-g1-validate.log",
+      "tail": "\n> vocabulary-core@0.1.1 validate\n> node scripts/validate-release.mjs\n\n{\n  \"validate\": \"PASS\",\n  \"dictionaryHash\": \"13f8d3d86c82b3b0c23cc8d6495eea7cfe7f5c1857aa893531a76bca40bceffd\",\n  \"words\": 6012,\n  \"uniqueRawSenses\": 28540,\n  \"rawSenseOccurrences\": 28562,\n  \"translations\": 28562,\n  \"primaryLearnerDefinitions\": 8556,\n  \"secondaryLearnerDefinitions\": 10504,\n  \"statusCounts\": {\n    \"verified\": 313,\n    \"ai_reviewed\": 361,\n    \"generated\": 17389,\n    \"fallback\": 5,\n    \"pending\": 10494\n  },\n  \"runtimePlaceholders\": 0,\n  \"verifiedCanonicalRecordCount\": 0,\n  \"claimedVerifiedCanonicalRecordCount\": 120,\n  \"identities\": {\n    \"schemaVersion\": \"b0-1\",\n    \"wordCount\": 6012,\n    \"sourceEdition\": \"2025\",\n    \"wordIdsHash\": \"65e738196d55dd11f388e2b5a90b16bd2fd98148c16c68992879b3d1db2aa136\",\n    \"senseRelationshipsHash\": \"ab358688478b82b2250e9b4c1508688ab3ffe2d765761d0cfd69e5122d1c3996\"\n  }\n}\n"
+    },
+    {
+      "name": "test",
+      "command": "npm run test",
+      "exitCode": 0,
+      "signal": null,
+      "error": null,
+      "outputSha256": "822cfc62f97de8f092950c662241cb1e946077697317a2e6c6b6e3ca1152cbdf",
+      "log": "C:\\Users\\justi\\.codex\\visualizations\\2026\\10\\15\\01a13f1d-cbef-7412-a651-d03f03844a60\\phase-g1-test.log",
+      "tail": "\n> vocabulary-core@0.1.1 test\n> node scripts/test-release.mjs\n\n{\n  \"result\": \"PASS\",\n  \"vocabularyVersion\": \"0.1.1\",\n  \"independentBuild\": true,\n  \"stableIdentity\": \"PASS\",\n  \"words\": 6012,\n  \"uniqueRawSenses\": 28540,\n  \"relationships\": 28562,\n  \"translations\": 28562,\n  \"primaryLearnerDefinitions\": 8556,\n  \"secondaryLearnerDefinitions\": 10504,\n  \"deterministic\": {\n    \"dictionaryHash\": \"PASS\",\n    \"vocabappPayloadHash\": \"PASS\",\n    \"knowledgeKingPayloadHash\": \"PASS\",\n    \"bytesExceptManifest\": \"PASS\",\n    \"sourceRevision\": \"PASS\",\n    \"differentGeneratedAtTested\": true,\n    \"comparedExportFiles\": 13\n  },\n  \"hashes\": {\n    \"dictionaryHash\": \"13f8d3d86c82b3b0c23cc8d6495eea7cfe7f5c1857aa893531a76bca40bceffd\",\n    \"vocabAppPayloadHash\": \"129a56515f639223eb51a98c56faff133bf4f4b0d2c039b2d3ee8423e612a229\",\n    \"knowledgeKingPayloadHash\": \"dd21199eb11bf944b7900f27c0ff4a54e8d62ebc6b50d540079e17cc4012eaa4\"\n  },\n  \"sourceRevision\": {\n    \"schemaVersion\": \"external-source-revision-1\",\n    \"kind\": \"content-addressed\",\n    \"revision\": \"sha256:19f64daac75a20244f51c0845dc3e76efa2fe5a708f588232ed3e4754c4196af\",\n    \"scope\": \"canonical bytes, LF-normalized src/scripts, package/lock, frozen Phase C and reviewed release/pilot contracts\",\n    \"phaseCCheckpoint\": \"62fb222d219fccf7df9c961a543465c28521bdc8\"\n  },\n  \"canonicalAndCompiledParity\": {\n    \"words\": 6012,\n    \"rawOccurrences\": 28562\n  },\n  \"offlineStandaloneCopy\": {\n    \"result\": \"PASS\",\n    \"noAppFilesCopied\": true,\n    \"dependenciesInstalled\": false,\n    \"offlineBuildAndBothExportImports\": \"PASS\"\n  },\n  \"runtimeExternalImports\": 0,\n  \"knowledgeKingCompatibilityVerified\": false\n}\n"
+    },
+    {
+      "name": "build",
+      "command": "npm run build",
+      "exitCode": 0,
+      "signal": null,
+      "error": null,
+      "outputSha256": "1843587b80723d8a3fd8239411758f5a46df78753f970e37769c8583b0d4b527",
+      "log": "C:\\Users\\justi\\.codex\\visualizations\\2026\\10\\15\\01a13f1d-cbef-7412-a651-d03f03844a60\\phase-g1-build.log",
+      "tail": "\n> vocabulary-core@0.1.1 build\n> node scripts/build-release.mjs\n\n{\n  \"manifest\": {\n    \"vocabularyVersion\": \"0.1.1\",\n    \"schemaVersion\": \"core-manifest-1\",\n    \"wordCount\": 6012,\n    \"levelCounts\": {\n      \"1\": 1002,\n      \"2\": 1002,\n      \"3\": 1002,\n      \"4\": 1002,\n      \"5\": 1002,\n      \"6\": 1002\n    },\n    \"dictionaryHash\": \"13f8d3d86c82b3b0c23cc8d6495eea7cfe7f5c1857aa893531a76bca40bceffd\",\n    \"generatedAt\": \"2026-10-18T00:00:00.000Z\",\n    \"sourceRevision\": {\n      \"schemaVersion\": \"external-source-revision-1\",\n      \"kind\": \"content-addressed\",\n      \"revision\": \"sha256:19f64daac75a20244f51c0845dc3e76efa2fe5a708f588232ed3e4754c4196af\",\n      \"scope\": \"canonical bytes, LF-normalized src/scripts, package/lock, frozen Phase C and reviewed release/pilot contracts\",\n      \"phaseCCheckpoint\": \"62fb222d219fccf7df9c961a543465c28521bdc8\"\n    },\n    \"resolverVersion\": \"core-candidate-b1\",\n    \"exports\": {\n      \"vocabapp\": {\n        \"schemaVersion\": \"vocabapp-candidate-2\",\n        \"payloadHash\": \"129a56515f639223eb51a98c56faff133bf4f4b0d2c039b2d3ee8423e612a229\"\n      },\n      \"knowledge-king\": {\n        \"schemaVersion\": \"knowledge-king-provisional-1\",\n        \"payloadHash\": \"dd21199eb11bf944b7900f27c0ff4a54e8d62ebc6b50d540079e17cc4012eaa4\",\n        \"compatibilityVerified\": false\n      }\n    },\n    \"canonicalSourceRevision\": {\n      \"gitCommit\": \"b451ad3dd1293a873a29bd0e95a080ce78739e57\",\n      \"inputContentHash\": \"9545a2bb317ad585a5d03c8148b4ac640746af3c77a716c55b013f827e58ac97\",\n      \"dirtyInputPaths\": [\n        \"src/data/wordDefinitionsZhTW_L4.js\"\n      ],\n      \"basis\": \"Verified working-tree runtime; includes existing dirty source snapshot, not an assertion of a clean HEAD.\"\n    },\n    \"compatibilityMetadata\": {\n      \"frozenPayloadVocabularyVersion\": \"0.0.0-candidate.ed32ab43f43d\",\n      \"policy\": \"0.1.1 is an explicit reviewed pilot delta from frozen 0.1.0; emitted payload hashes cover the new bytes. The release manifest is authoritative for vocabularyVersion.\"\n    }\n  },\n  \"validation\": {\n    \"words\": 6012,\n    \"uniqueRawSenses\": 28540,\n    \"rawSenseOccurrences\": 28562,\n    \"translations\": 28562,\n    \"primaryLearnerDefinitions\": 8556,\n    \"secondaryLearnerDefinitions\": 10504,\n    \"statusCounts\": {\n      \"verified\": 313,\n      \"ai_reviewed\": 361,\n      \"generated\": 17389,\n      \"fallback\": 5,\n      \"pending\": 10494\n    },\n    \"runtimePlaceholders\": 0,\n    \"verifiedCanonicalRecordCount\": 0,\n    \"claimedVerifiedCanonicalRecordCount\": 120,\n    \"identities\": {\n      \"schemaVersion\": \"b0-1\",\n      \"wordCount\": 6012,\n      \"sourceEdition\": \"2025\",\n      \"wordIdsHash\": \"65e738196d55dd11f388e2b5a90b16bd2fd98148c16c68992879b3d1db2aa136\",\n      \"senseRelationshipsHash\": \"ab358688478b82b2250e9b4c1508688ab3ffe2d765761d0cfd69e5122d1c3996\"\n    }\n  }\n}\n"
+    },
+    {
+      "name": "lint",
+      "command": "npm run lint",
+      "exitCode": 0,
+      "signal": null,
+      "error": null,
+      "outputSha256": "c21db8ff65389ecf9f17a94e7765f4bccc035af75ec8294db096275950f4b483",
+      "log": "C:\\Users\\justi\\.codex\\visualizations\\2026\\10\\15\\01a13f1d-cbef-7412-a651-d03f03844a60\\phase-g1-lint.log",
+      "tail": "\n> vocabulary-core@0.1.1 lint\n> node scripts/check-runtime.mjs\n\n{\"lint\":\"PASS\",\"syntaxAndDependencyChecks\":16,\"externalPackageDependencies\":0}\n"
+    }
+  ],
+  "appImpactReport": "reports/zhTW-quality-pilot-app-impact.json",
+  "appConsumerChecks": {
+    "vocabAppPayloadVerifier": "PASS",
+    "vocabAppCompiledOther6009Parity": "PASS",
+    "knowledgeKingRebasedInMemoryProjection": "PASS",
+    "actualAppSyncPerformed": false
+  },
+  "appPreservation": {
+    "vocabApp": {
+      "head": "41888eed0ec95a8db3b1c133d35015ce5dda31fb",
+      "branch": "feature/dictionary-contextual-completion",
+      "filesChecked": 691,
+      "allFileHashesUnchanged": true,
+      "statusUnchanged": true,
+      "noAppWrites": true
+    },
+    "knowledgeKing": {
+      "head": "71f1d77b69ca855ae780f16d2058c0a1f473c7ea",
+      "branch": "codex/pvp-review",
+      "filesChecked": 163,
+      "allFileHashesUnchanged": true,
+      "statusUnchanged": true,
+      "noAppWrites": true
+    }
+  },
+  "CORE_RELEASE_READY": true
+}

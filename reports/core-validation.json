@@ -5,14 +5,14 @@
     "uniqueRawSenses": 28540,
     "rawSenseOccurrences": 28562,
     "translations": 28562,
-    "primaryLearnerDefinitions": 8552,
+    "primaryLearnerDefinitions": 8556,
     "secondaryLearnerDefinitions": 10504,
     "statusCounts": {
       "verified": 313,
-      "ai_reviewed": 347,
-      "generated": 17396,
+      "ai_reviewed": 361,
+      "generated": 17389,
       "fallback": 5,
-      "pending": 10501
+      "pending": 10494
     },
     "runtimePlaceholders": 0,
     "verifiedCanonicalRecordCount": 0,
@@ -51,9 +51,9 @@
     "exportBytesExceptManifest": "PASS",
     "generatedAtDeliberatelyDifferent": true,
     "hashes": {
-      "dictionaryHash": "ed32ab43f43db695708150e28f4c1940107e132a2cbaf7de21628029521bf4d7",
-      "vocabAppPayloadHash": "451cd375cc81bc09fc994e96934e2da32a753585fd9eadcd13aa10742cbbbe62",
-      "knowledgeKingPayloadHash": "d989b1f858e4808f8eb597278ffbb6b309bce15a4c5245c18f2fc76541e5de0e"
+      "dictionaryHash": "13f8d3d86c82b3b0c23cc8d6495eea7cfe7f5c1857aa893531a76bca40bceffd",
+      "vocabAppPayloadHash": "129a56515f639223eb51a98c56faff133bf4f4b0d2c039b2d3ee8423e612a229",
+      "knowledgeKingPayloadHash": "dd21199eb11bf944b7900f27c0ff4a54e8d62ebc6b50d540079e17cc4012eaa4"
     },
     "comparedExportFileCount": 13,
     "compiledWordParity": 6012,

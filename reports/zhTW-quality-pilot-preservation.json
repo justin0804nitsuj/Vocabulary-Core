@@ -1,0 +1,71 @@
+{
+  "baselineCommit": "d7759c744ffa0f74bef001469dffdcabc7764d60",
+  "branch": "codex/zh-tw-quality-pilot",
+  "changedOriginalFiles": [
+    "README.md",
+    "canonical/learner-priority.json",
+    "canonical/metadata.json",
+    "canonical/translations/zh-TW.json",
+    "canonical/words.json",
+    "docs/BUILD_CONTRACT.md",
+    "docs/CANONICAL_MODEL.md",
+    "package-lock.json",
+    "package.json",
+    "reports/core-validation.json",
+    "reports/external-validation.json",
+    "scripts/build-release.mjs",
+    "scripts/test-release.mjs",
+    "scripts/test.mjs",
+    "scripts/validate-release.mjs",
+    "scripts/validate.mjs"
+  ],
+  "frozenIdentityPolicyRuntimeAndOldEvidenceUnchanged": true,
+  "expectedCommitFiles": [
+    "README.md",
+    "canonical/learner-priority.json",
+    "canonical/metadata.json",
+    "canonical/provenance/files/zhTW-quality-pilot.json",
+    "canonical/translations/zh-TW.json",
+    "canonical/words.json",
+    "docs/BUILD_CONTRACT.md",
+    "docs/CANONICAL_MODEL.md",
+    "docs/DICTIONARY_METRICS_CONTRACT.md",
+    "package-lock.json",
+    "package.json",
+    "reports/core-validation.json",
+    "reports/external-validation.json",
+    "reports/releases/0.1.1.json",
+    "reports/zhTW-quality-pilot-app-impact.json",
+    "reports/zhTW-quality-pilot-baseline.json",
+    "reports/zhTW-quality-pilot-preservation.json",
+    "reports/zhTW-quality-pilot.json",
+    "reports/zhTW-quality-pilot.md",
+    "scripts/build-release.mjs",
+    "scripts/quality-pilot.mjs",
+    "scripts/release-contract.mjs",
+    "scripts/test-release.mjs",
+    "scripts/test.mjs",
+    "scripts/validate-release.mjs",
+    "scripts/validate.mjs"
+  ],
+  "apps": {
+    "vocabApp": {
+      "head": "41888eed0ec95a8db3b1c133d35015ce5dda31fb",
+      "branch": "feature/dictionary-contextual-completion",
+      "filesChecked": 691,
+      "allFileHashesUnchanged": true,
+      "statusUnchanged": true,
+      "noAppWrites": true
+    },
+    "knowledgeKing": {
+      "head": "71f1d77b69ca855ae780f16d2058c0a1f473c7ea",
+      "branch": "codex/pvp-review",
+      "filesChecked": 163,
+      "allFileHashesUnchanged": true,
+      "statusUnchanged": true,
+      "noAppWrites": true
+    }
+  },
+  "allAppFilesUnchanged": true,
+  "noPushOrDeploy": true
+}

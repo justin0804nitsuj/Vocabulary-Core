@@ -1,0 +1,338 @@
+{
+  "schemaVersion": "quality-pilot-app-impact-1",
+  "analysisOnly": true,
+  "appsModified": false,
+  "coreVersion": "0.1.1",
+  "appBaselines": {
+    "vocabApp": {
+      "head": "41888eed0ec95a8db3b1c133d35015ce5dda31fb",
+      "branch": "feature/dictionary-contextual-completion",
+      "filesChecked": 691,
+      "allFileHashesUnchanged": true,
+      "statusUnchanged": true,
+      "noAppWrites": true
+    },
+    "knowledgeKing": {
+      "head": "71f1d77b69ca855ae780f16d2058c0a1f473c7ea",
+      "branch": "codex/pvp-review",
+      "filesChecked": 163,
+      "allFileHashesUnchanged": true,
+      "statusUnchanged": true,
+      "noAppWrites": true
+    }
+  },
+  "vocabApp": {
+    "existingPayloadVerifier": "PASS",
+    "pureCompiledCoreImport": "PASS",
+    "words": 6012,
+    "relationships": 28562,
+    "other6009LearnerOutputsUnchanged": true,
+    "expectedPrimary": [
+      {
+        "wordId": "cookie-190",
+        "baseMeaning": "餅乾",
+        "primary": [
+          {
+            "senseId": "cookie%1:13:00::",
+            "sourceSenseIds": [
+              "cookie%1:13:00::"
+            ],
+            "meaningZhTW": "餅乾",
+            "status": "ai_reviewed"
+          },
+          {
+            "senseId": "cookie%1:18:00::",
+            "sourceSenseIds": [
+              "cookie%1:18:00::"
+            ],
+            "meaningZhTW": "牧場或營地的廚師",
+            "status": "ai_reviewed"
+          },
+          {
+            "senseId": "cookie%1:10:00::",
+            "sourceSenseIds": [
+              "cookie%1:10:00::"
+            ],
+            "meaningZhTW": "Cookie（網站儲存在使用者電腦的文字資料）",
+            "status": "ai_reviewed"
+          }
+        ]
+      },
+      {
+        "wordId": "queen-687",
+        "baseMeaning": "女王；王后",
+        "primary": [
+          {
+            "senseId": "queen%1:05:01::",
+            "sourceSenseIds": [
+              "queen%1:05:01::"
+            ],
+            "meaningZhTW": "蜂后；蟻后等群居昆蟲的繁殖雌體",
+            "status": "ai_reviewed"
+          },
+          {
+            "senseId": "queen%1:18:00::",
+            "sourceSenseIds": [
+              "queen%1:18:00::"
+            ],
+            "meaningZhTW": "女王",
+            "status": "ai_reviewed"
+          },
+          {
+            "senseId": "queen%1:18:01::",
+            "sourceSenseIds": [
+              "queen%1:18:01::"
+            ],
+            "meaningZhTW": "王后（國王的妻子或遺孀）",
+            "status": "ai_reviewed"
+          }
+        ]
+      },
+      {
+        "wordId": "typhoon-1937",
+        "baseMeaning": "颱風",
+        "primary": [
+          {
+            "senseId": "typhoon%1:19:00::",
+            "sourceSenseIds": [
+              "typhoon%1:19:00::"
+            ],
+            "meaningZhTW": "颱風",
+            "status": "ai_reviewed"
+          }
+        ]
+      }
+    ],
+    "nextSync": "Update exact Core commit/version/dictionary/payload/source-revision pin and regenerate through the existing sync; no floating version."
+  },
+  "knowledgeKing": {
+    "currentProfileFailsClosedOnNewCore": true,
+    "currentVersionGuard": "loadConfig explicitly permits only 0.1.0",
+    "currentLegacyBaselineHashGuard": true,
+    "decisions": [
+      {
+        "wordId": "cookie-190",
+        "field": "fallbackMeaning",
+        "action": "RETIRE",
+        "legacyValue": "餅乾",
+        "oldCoreValue": "餅幹",
+        "reason": "New Core base equals the existing display; the override/preferred value is redundant."
+      },
+      {
+        "wordId": "cookie-190",
+        "field": "preferredMeaning",
+        "action": "RETIRE",
+        "legacyValue": "餅乾",
+        "oldCoreValue": null,
+        "reason": "New Core base equals the existing display; the override/preferred value is redundant."
+      },
+      {
+        "wordId": "cookie-190",
+        "field": "primaryDefinitions",
+        "action": "RETIRE",
+        "legacyValue": [
+          {
+            "senseKey": "cookie%1:13:00::",
+            "partOfSpeech": "noun",
+            "meaningZhTW": "餅乾"
+          }
+        ],
+        "oldCoreValue": [
+          {
+            "senseKey": "cookie%1:13:00::",
+            "partOfSpeech": "noun",
+            "meaningZhTW": "餅幹"
+          }
+        ],
+        "reason": "Old definition profile suppresses new meanings or preserves wrong sense alignment; adopt individually reviewed Core definitions."
+      },
+      {
+        "wordId": "queen-687",
+        "field": "fallbackMeaning",
+        "action": "RETIRE",
+        "legacyValue": "女王；王后",
+        "oldCoreValue": "王後",
+        "reason": "New Core base equals the existing display; the override/preferred value is redundant."
+      },
+      {
+        "wordId": "queen-687",
+        "field": "preferredMeaning",
+        "action": "RETIRE",
+        "legacyValue": "女王；王后",
+        "oldCoreValue": null,
+        "reason": "New Core base equals the existing display; the override/preferred value is redundant."
+      },
+      {
+        "wordId": "queen-687",
+        "field": "primaryDefinitions",
+        "action": "RETIRE",
+        "legacyValue": [
+          {
+            "senseKey": "queen%1:05:01::",
+            "partOfSpeech": "noun",
+            "meaningZhTW": "女王"
+          },
+          {
+            "senseKey": "queen%1:18:00::",
+            "partOfSpeech": "noun",
+            "meaningZhTW": "王后"
+          },
+          {
+            "senseKey": "queen%1:18:01::",
+            "partOfSpeech": "noun",
+            "meaningZhTW": "蜂后"
+          }
+        ],
+        "oldCoreValue": [
+          {
+            "senseKey": "queen%1:05:01::",
+            "partOfSpeech": "noun",
+            "meaningZhTW": "王後"
+          }
+        ],
+        "reason": "Old definition profile suppresses new meanings or preserves wrong sense alignment; adopt individually reviewed Core definitions."
+      }
+    ],
+    "KEEP": {
+      "pilotEntries": 0,
+      "otherWordEntries": 588,
+      "reason": "Other 6009 words retain their accepted compatibility differences."
+    },
+    "REVIEW": [
+      {
+        "wordId": "cookie-190",
+        "reason": "Primary grows from 1 to 3; explicitly accept new cook/computing meanings and revised semantic fingerprints."
+      },
+      {
+        "wordId": "queen-687",
+        "reason": "Replace wrong Primary sense alignment; review seven newly translated Secondary meanings and label the offensive-register sense; keep Secondary assignment."
+      },
+      {
+        "wordId": "typhoon-1937",
+        "reason": "No old profile entry exists. Adopt 颱風 for base/sense; do not add a preservation override for 臺風."
+      }
+    ],
+    "inMemoryNextSyncProjection": {
+      "result": "PASS",
+      "realCurrentAdapterFunctionsUsed": true,
+      "profileEntriesAfterRetirement": 588,
+      "other6009RecordsUnchanged": true,
+      "definitions": 9160,
+      "primaryDefinitions": 9139,
+      "secondaryDefinitions": 21,
+      "pilotRecords": [
+        {
+          "id": "cookie-190",
+          "word": "cookie",
+          "partOfSpeech": "n.",
+          "level": 1,
+          "fallbackMeaning": "餅乾",
+          "primaryDefinitions": [
+            {
+              "senseKey": "cookie%1:13:00::",
+              "partOfSpeech": "noun",
+              "meaningZhTW": "餅乾"
+            },
+            {
+              "senseKey": "cookie%1:18:00::",
+              "partOfSpeech": "noun",
+              "meaningZhTW": "牧場或營地的廚師"
+            },
+            {
+              "senseKey": "cookie%1:10:00::",
+              "partOfSpeech": "noun",
+              "meaningZhTW": "Cookie（網站儲存在使用者電腦的文字資料）"
+            }
+          ],
+          "secondaryDefinitions": []
+        },
+        {
+          "id": "queen-687",
+          "word": "queen",
+          "partOfSpeech": "n.",
+          "level": 1,
+          "fallbackMeaning": "女王；王后",
+          "primaryDefinitions": [
+            {
+              "senseKey": "queen%1:05:01::",
+              "partOfSpeech": "noun",
+              "meaningZhTW": "蜂后；蟻后等群居昆蟲的繁殖雌體"
+            },
+            {
+              "senseKey": "queen%1:18:00::",
+              "partOfSpeech": "noun",
+              "meaningZhTW": "女王"
+            },
+            {
+              "senseKey": "queen%1:18:01::",
+              "partOfSpeech": "noun",
+              "meaningZhTW": "王后（國王的妻子或遺孀）"
+            }
+          ],
+          "secondaryDefinitions": [
+            {
+              "senseKey": "queen%1:18:04::",
+              "partOfSpeech": "noun",
+              "meaningZhTW": "同類中的翹楚（女性擬人稱呼）"
+            },
+            {
+              "senseKey": "queen%1:18:02::",
+              "partOfSpeech": "noun",
+              "meaningZhTW": "男同性戀者（貶稱）"
+            },
+            {
+              "senseKey": "queen%1:06:01::",
+              "partOfSpeech": "noun",
+              "meaningZhTW": "Q牌（撲克牌）"
+            },
+            {
+              "senseKey": "queen%1:06:00::",
+              "partOfSpeech": "noun",
+              "meaningZhTW": "后（西洋棋棋子）"
+            },
+            {
+              "senseKey": "queen%1:05:02::",
+              "partOfSpeech": "noun",
+              "meaningZhTW": "裸鼴鼠群體中的繁殖雌體"
+            },
+            {
+              "senseKey": "queen%1:05:03::",
+              "partOfSpeech": "noun",
+              "meaningZhTW": "母貓"
+            },
+            {
+              "senseKey": "queen%1:18:05::",
+              "partOfSpeech": "noun",
+              "meaningZhTW": "頂尖女選手"
+            }
+          ]
+        },
+        {
+          "id": "typhoon-1937",
+          "word": "typhoon",
+          "partOfSpeech": "n.",
+          "level": 2,
+          "fallbackMeaning": "颱風",
+          "primaryDefinitions": [
+            {
+              "senseKey": "typhoon%1:19:00::",
+              "partOfSpeech": "noun",
+              "meaningZhTW": "颱風"
+            }
+          ],
+          "secondaryDefinitions": []
+        }
+      ],
+      "writtenToApp": false
+    },
+    "nextSyncBlockers": [
+      "Current version guard hardcodes 0.1.0.",
+      "Both exact pins/artifact hashes still identify the 0.1.0/F1 release.",
+      "Six pilot profile entries must retire and profile/adapter/legacy/effective-artifact hashes must be reviewed/recomputed.",
+      "F1 exact legacy-output/9151-definition acceptance must be rebaselined only for the approved pilot delta; verify PvP compatibility token and expected question changes."
+    ]
+  },
+  "CORE_RELEASE_READY": true,
+  "READY_TO_SYNC_BOTH_APPS": false,
+  "reason": "Both Core exports and their consumer data contracts pass; unmodified Apps remain pinned/frozen at 0.1.0, and KK needs a separately authorized version/profile/baseline update before real sync."
+}

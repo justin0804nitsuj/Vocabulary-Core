@@ -24,16 +24,16 @@
     "wordCount": 6012,
     "runtimeRawSenseCount": 28562,
     "verifiedRawSenseCount": 313,
-    "aiReviewedRawSenseCount": 347,
-    "reviewedSemanticCount": 658,
-    "reviewedTargetCount": 660,
+    "aiReviewedRawSenseCount": 361,
+    "reviewedSemanticCount": 672,
+    "reviewedTargetCount": 674,
     "verifiedCanonicalRecordCount": 0,
     "claimedVerifiedCanonicalRecordCount": 120,
-    "runtimeResolvedDefinitionCount": 18061,
+    "runtimeResolvedDefinitionCount": 18068,
     "sourceOverrideCount": 1903,
     "sourceAutoDifferentiatedCount": 1030,
     "runtimeAuthoritativeAutoDifferentiatedCount": 0,
-    "pendingRawSenseCount": 10501,
+    "pendingRawSenseCount": 10494,
     "placeholderSourceCount": 574,
     "placeholderRuntimeCount": 0
   },
@@ -44,7 +44,7 @@
       "wordId": "cookie-190",
       "word": "cookie",
       "level": 1,
-      "currentBaseMeaning": "餅幹",
+      "currentBaseMeaning": "餅乾",
       "issueType": "TAIWAN_ORTHOGRAPHY_AND_SEMANTIC_MISMATCH",
       "recommendedBaseMeaning": "餅乾",
       "affectedSenseIds": [
@@ -57,19 +57,19 @@
           "senseId": "cookie%1:13:00::",
           "meaningZhTW": "餅乾",
           "englishDefinition": "any of various small flat sweet cakes",
-          "status": "needs_human_review"
+          "status": "ai_reviewed"
         },
         {
           "senseId": "cookie%1:18:00::",
           "meaningZhTW": "牧場或營地的廚師",
           "englishDefinition": "the cook on a ranch or at a camp",
-          "status": "needs_human_review"
+          "status": "ai_reviewed"
         },
         {
           "senseId": "cookie%1:10:00::",
-          "meaningZhTW": "Cookie；網站儲存在電腦的資料",
+          "meaningZhTW": "Cookie（網站儲存在使用者電腦的文字資料）",
           "englishDefinition": "a short line of text that a web site puts on your computer's hard drive when you access the web site",
-          "status": "needs_human_review"
+          "status": "ai_reviewed"
         }
       ],
       "sourceLayer": [
@@ -77,9 +77,9 @@
         "src/data/words.js",
         "src/data/wordDefinitionsZhTW_L1.js"
       ],
-      "status": "needs_human_review",
-      "canonicalCorrectionEntry": "Pending review; add exact (wordId, senseId) records to reports/dictionary-safety-reviewed-senses.json after review",
-      "explanation": "Proposal only; neither the base word table nor generated snapshots are auto-fixed.",
+      "status": "resolved_ai_reviewed_pilot",
+      "canonicalCorrectionEntry": "canonical/provenance/files/zhTW-quality-pilot.json",
+      "explanation": "G1 exact-sense AI-assisted review applied to canonical inputs; original raw assignments/order and human-verification metrics retained.",
       "references": [
         "https://dict.mini.moe.edu.tw/SearchIndex/word_detail?wordID=D0000707"
       ]
@@ -88,7 +88,7 @@
       "wordId": "queen-687",
       "word": "queen",
       "level": 1,
-      "currentBaseMeaning": "王後",
+      "currentBaseMeaning": "女王；王后",
       "issueType": "TAIWAN_ORTHOGRAPHY_AND_SEMANTIC_MISMATCH",
       "recommendedBaseMeaning": "女王；王后",
       "affectedSenseIds": [
@@ -108,61 +108,61 @@
           "senseId": "queen%1:05:01::",
           "meaningZhTW": "蜂后；蟻后等群居昆蟲的繁殖雌體",
           "englishDefinition": "the only fertile female in a colony of social insects such as bees and ants and termites; its function is to lay eggs",
-          "status": "needs_human_review"
+          "status": "ai_reviewed"
         },
         {
           "senseId": "queen%1:18:00::",
           "meaningZhTW": "女王",
           "englishDefinition": "a female sovereign ruler",
-          "status": "needs_human_review"
+          "status": "ai_reviewed"
         },
         {
           "senseId": "queen%1:18:01::",
-          "meaningZhTW": "王后",
+          "meaningZhTW": "王后（國王的妻子或遺孀）",
           "englishDefinition": "the wife or widow of a king",
-          "status": "needs_human_review"
+          "status": "ai_reviewed"
         },
         {
           "senseId": "queen%1:18:04::",
-          "meaningZhTW": "翹楚；女王（比喻）",
+          "meaningZhTW": "同類中的翹楚（女性擬人稱呼）",
           "englishDefinition": "something personified as a woman who is considered the best or most important of her kind",
-          "status": "needs_human_review"
+          "status": "ai_reviewed"
         },
         {
           "senseId": "queen%1:18:02::",
-          "meaningZhTW": "針對同性戀男性的貶稱（建議排除一般測驗）",
+          "meaningZhTW": "男同性戀者（貶稱）",
           "englishDefinition": "offensive term for a homosexual man",
-          "status": "needs_human_review"
+          "status": "ai_reviewed"
         },
         {
           "senseId": "queen%1:06:01::",
-          "meaningZhTW": "撲克牌的 Q 牌",
+          "meaningZhTW": "Q牌（撲克牌）",
           "englishDefinition": "one of four face cards in a deck bearing a picture of a queen",
-          "status": "needs_human_review"
+          "status": "ai_reviewed"
         },
         {
           "senseId": "queen%1:06:00::",
-          "meaningZhTW": "西洋棋的后",
+          "meaningZhTW": "后（西洋棋棋子）",
           "englishDefinition": "(chess) the most powerful piece",
-          "status": "needs_human_review"
+          "status": "ai_reviewed"
         },
         {
           "senseId": "queen%1:05:02::",
           "meaningZhTW": "裸鼴鼠群體中的繁殖雌體",
           "englishDefinition": "an especially large mole rat and the only member of a colony of naked mole rats to bear offspring which are sired by only a few males",
-          "status": "needs_human_review"
+          "status": "ai_reviewed"
         },
         {
           "senseId": "queen%1:05:03::",
           "meaningZhTW": "母貓",
           "englishDefinition": "female cat",
-          "status": "needs_human_review"
+          "status": "ai_reviewed"
         },
         {
           "senseId": "queen%1:18:05::",
-          "meaningZhTW": "女子冠軍",
+          "meaningZhTW": "頂尖女選手",
           "englishDefinition": "a female competitor who holds a preeminent position",
-          "status": "needs_human_review"
+          "status": "ai_reviewed"
         }
       ],
       "sourceLayer": [
@@ -170,9 +170,9 @@
         "src/data/words.js",
         "src/data/wordDefinitionsZhTW_L1.js"
       ],
-      "status": "needs_human_review",
-      "canonicalCorrectionEntry": "Pending review; add exact (wordId, senseId) records to reports/dictionary-safety-reviewed-senses.json after review",
-      "explanation": "Proposal only; neither the base word table nor generated snapshots are auto-fixed.",
+      "status": "resolved_ai_reviewed_pilot",
+      "canonicalCorrectionEntry": "canonical/provenance/files/zhTW-quality-pilot.json",
+      "explanation": "G1 exact-sense AI-assisted review applied to canonical inputs; original raw assignments/order and human-verification metrics retained.",
       "references": [
         "https://dict.revised.moe.edu.tw/dictView.jsp?ID=58999&la=0&powerMode=0",
         "https://sutian.moe.edu.tw/zh-hant/su/1234/"
@@ -182,7 +182,7 @@
       "wordId": "typhoon-1937",
       "word": "typhoon",
       "level": 2,
-      "currentBaseMeaning": "臺風",
+      "currentBaseMeaning": "颱風",
       "issueType": "TAIWAN_ORTHOGRAPHY",
       "recommendedBaseMeaning": "颱風",
       "affectedSenseIds": [
@@ -193,7 +193,7 @@
           "senseId": "typhoon%1:19:00::",
           "meaningZhTW": "颱風",
           "englishDefinition": "a tropical cyclone occurring in the western Pacific or Indian oceans",
-          "status": "needs_human_review"
+          "status": "ai_reviewed"
         }
       ],
       "sourceLayer": [
@@ -201,9 +201,9 @@
         "src/data/words.js",
         "src/data/wordDefinitionsZhTW_L2.js"
       ],
-      "status": "needs_human_review",
-      "canonicalCorrectionEntry": "Pending review; add exact (wordId, senseId) records to reports/dictionary-safety-reviewed-senses.json after review",
-      "explanation": "Proposal only; neither the base word table nor generated snapshots are auto-fixed.",
+      "status": "resolved_ai_reviewed_pilot",
+      "canonicalCorrectionEntry": "canonical/provenance/files/zhTW-quality-pilot.json",
+      "explanation": "G1 exact-sense AI-assisted review applied to canonical inputs; original raw assignments/order and human-verification metrics retained.",
       "references": [
         "https://www.cwa.gov.tw/V8/C/P/Typhoon/TY_WARN.html"
       ]
@@ -393,6 +393,11 @@
       "sourceArtifact": "reports/dictionary-safety-reviewed-senses.json",
       "sha256": "7d76a9a5d0d2bb93ecdf70c034a8330afa73b0183f5c30fee86502baa8d68014",
       "localArtifact": "provenance/files/dictionary-safety-reviewed-senses.json"
+    },
+    {
+      "sourceArtifact": "canonical/provenance/files/zhTW-quality-pilot.json",
+      "sha256": "006b6ca804d83bba1dd057910045bc73eb5890d4125b6394134a05d4d480a047",
+      "localArtifact": "provenance/files/zhTW-quality-pilot.json"
     }
   ],
   "inputHashes": {
@@ -422,5 +427,22 @@
     "src/data/wordDefinitionsZhTW_L6.js": "b320859dc56a8d8cf189413b2d691213b625c13fc70a812e451f01ca78731f6f",
     "src/data/wordDefinitionsZhTW_L6_overrides.js": "ea13185f25dbf12edffe0c72038bcf662295e04f59f83241045b4737cb2a5f34",
     "src/data/words.js": "e1056e85fb2f2ff1dd7c1d8e865c3e2e0d2c1e9ae1ee84cb1936e947322e7250"
+  },
+  "qualityPilot": {
+    "id": "shared-zhTW-G1",
+    "version": "0.1.1",
+    "baselineCommit": "d7759c744ffa0f74bef001469dffdcabc7764d60",
+    "wordIds": [
+      "cookie-190",
+      "queen-687",
+      "typhoon-1937"
+    ],
+    "reviewArtifact": "canonical/provenance/files/zhTW-quality-pilot.json",
+    "reviewStatus": "ai_reviewed",
+    "humanApproved": false,
+    "baseReviewStatus": "ai_reviewed",
+    "runtimeBaseSelectionStatus": "fallback",
+    "rawAssignmentsAndOrderChanged": false,
+    "note": "Base edits are audited here; the unchanged base-selection policy still emits fallback metadata. No human-verified claim or schema change."
   }
 }

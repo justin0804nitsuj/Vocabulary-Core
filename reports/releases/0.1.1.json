@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "core-release-hashes-1",
+  "vocabularyVersion": "0.1.1",
+  "baselineCommit": "d7759c744ffa0f74bef001469dffdcabc7764d60",
+  "baselineDictionaryHash": "ed32ab43f43db695708150e28f4c1940107e132a2cbaf7de21628029521bf4d7",
+  "dictionaryHash": "13f8d3d86c82b3b0c23cc8d6495eea7cfe7f5c1857aa893531a76bca40bceffd",
+  "exports": {
+    "vocabapp": {
+      "schemaVersion": "vocabapp-candidate-2",
+      "payloadHash": "129a56515f639223eb51a98c56faff133bf4f4b0d2c039b2d3ee8423e612a229"
+    },
+    "knowledge-king": {
+      "schemaVersion": "knowledge-king-provisional-1",
+      "payloadHash": "dd21199eb11bf944b7900f27c0ff4a54e8d62ebc6b50d540079e17cc4012eaa4",
+      "compatibilityVerified": false
+    }
+  }
+}

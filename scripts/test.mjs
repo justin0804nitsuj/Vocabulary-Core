@@ -121,8 +121,12 @@ export async function runCoreTests() {
       for (const senseId of record.definitionMetadata.sourceSenseIds) assert(relationSet.has(JSON.stringify([record.id, senseId])));
     }
     const standalone = path.join(owned, 'standalone'); fs.mkdirSync(standalone);
-    for (const item of ['package.json', 'canonical', 'src', 'scripts']) copyTree(path.join(CORE_ROOT, item), path.join(standalone, item));
-    execFileSync(process.execPath, ['scripts/build.mjs'], { cwd: standalone, encoding: 'utf8', stdio: 'pipe', maxBuffer: 2 * 1024 * 1024 });
+    for (const item of ['package.json', 'package-lock.json', 'canonical', 'src', 'scripts']) copyTree(path.join(CORE_ROOT, item), path.join(standalone, item));
+    for (const item of ['reports/phase-c-baseline.json', 'reports/zhTW-quality-pilot-baseline.json', 'reports/releases/0.1.1.json']) {
+      const source = path.join(CORE_ROOT, item); if (!fs.existsSync(source)) continue;
+      fs.mkdirSync(path.dirname(path.join(standalone,item)), { recursive:true }); copyTree(source,path.join(standalone,item));
+    }
+    execFileSync(process.execPath, ['scripts/build-release.mjs'], { cwd: standalone, encoding: 'utf8', stdio: 'pipe', maxBuffer: 2 * 1024 * 1024 });
     execFileSync(process.execPath, ['--input-type=module', '-e',
       "import assert from 'node:assert/strict'; import {WORDS,getWordDefinitions} from './dist/vocabapp/index.js'; import {WORDS as K,COMPATIBILITY_VERIFIED} from './dist/knowledge-king/index.js'; assert.equal(WORDS.length,6012); assert.deepEqual(getWordDefinitions('cell-1136').rawPrimaryDefinitions.map(x=>x.chineseDefinition),['細胞','電池','牢房']); assert.equal(K.length,6012); assert.equal(COMPATIBILITY_VERIFIED,false);"],
       { cwd: standalone, encoding: 'utf8', stdio: 'pipe', maxBuffer: 2 * 1024 * 1024 });

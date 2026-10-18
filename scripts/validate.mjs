@@ -74,6 +74,16 @@ export function validateCanonical(model, root = CORE_ROOT) {
     const word = words.get(translation.wordId), sense = senses.get(translation.senseId);
     const support = proof.evidence.map((evidence) => {
       const artifact = artifacts.get(evidence.file); assert(artifact, 'Missing portable review artifact'); assert.equal(evidence.sha256, artifact.sha256);
+      if (evidence.file === 'canonical/provenance/files/zhTW-quality-pilot.json') {
+        const row = artifact.rows.find(item => item.kind === 'sense' && item.wordId === proof.wordId && item.senseId === proof.senseId && item.newValue === proof.meaningZhTW);
+        assert(row, 'Missing exact pilot review row'); assert.equal(row.englishDefinition, sense.englishDefinition);
+        assert.equal(row.partOfSpeech, sense.partOfSpeech); assert.equal(row.status, 'ai_reviewed');
+        assert.equal(row.humanApproved, false); assert.equal(row.reviewDecision, 'AI_REVIEWED');
+        assert.equal(evidence.decision, 'AI_REVIEWED');
+        const relationship = relations.get(key(translation));
+        assert.equal(row.assignment, relationship.assignment); assert.equal(row.order, relationship.order);
+        return 'ai_reviewed';
+      }
       if (evidence.file.includes('final-human-review-reviewed-senses')) {
         const row = artifact.rows.find((item) => item.senseId === proof.senseId && item.word === word.word && Number(item.level) === word.level && item.finalZhTw === proof.meaningZhTW);
         assert(row); assert.equal(evidence.decision, row.status);
@@ -124,6 +134,11 @@ export function validateCanonical(model, root = CORE_ROOT) {
   assert.equal(placeholders, 0);
   assert.equal(statusCounts.verified, model.metadata.metricsContract.verifiedRawSenseCount);
   assert.equal(statusCounts.ai_reviewed, model.metadata.metricsContract.aiReviewedRawSenseCount);
+  const reviewed = model.translations.filter(row => ['verified','ai_reviewed'].includes(row.translationStatus));
+  assert.equal(new Set(reviewed.map(row => row.senseId)).size, model.metadata.metricsContract.reviewedSemanticCount, 'Reviewed semantic universe must use raw senseId');
+  assert.equal(reviewed.length, model.metadata.metricsContract.reviewedTargetCount);
+  assert.equal(statusCounts.pending, model.metadata.metricsContract.pendingRawSenseCount);
+  assert.equal(model.translations.filter(row => typeof row.meaningZhTW === 'string' && row.meaningZhTW.trim()).length, model.metadata.metricsContract.runtimeResolvedDefinitionCount);
   return { words: model.words.length, uniqueRawSenses: model.senses.length, rawSenseOccurrences: model.wordSenses.length,
     translations: model.translations.length, primaryLearnerDefinitions: primary, secondaryLearnerDefinitions: secondary,
     statusCounts, runtimePlaceholders: placeholders, verifiedCanonicalRecordCount: model.metadata.metricsContract.verifiedCanonicalRecordCount,
