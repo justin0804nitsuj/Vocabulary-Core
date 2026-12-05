@@ -122,7 +122,7 @@ export async function runCoreTests() {
     }
     const standalone = path.join(owned, 'standalone'); fs.mkdirSync(standalone);
     for (const item of ['package.json', 'package-lock.json', 'canonical', 'src', 'scripts']) copyTree(path.join(CORE_ROOT, item), path.join(standalone, item));
-    for (const item of ['reports/phase-c-baseline.json', 'reports/zhTW-quality-pilot-baseline.json', 'reports/releases/0.1.1.json']) {
+    for (const item of ['reports/phase-c-baseline.json', 'reports/zhTW-quality-pilot-baseline.json', 'reports/releases/0.1.1.json', 'reports/releases/0.1.2.json', 'reports/primary-quality-20261205-baseline.json']) {
       const source = path.join(CORE_ROOT, item); if (!fs.existsSync(source)) continue;
       fs.mkdirSync(path.dirname(path.join(standalone,item)), { recursive:true }); copyTree(source,path.join(standalone,item));
     }

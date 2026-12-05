@@ -1,3 +1,4 @@
+import { auditPrimaryQuality } from './primary-quality.mjs';
 import assert from 'node:assert/strict';
 import path from 'node:path';
 import { CORE_ROOT, loadCanonical, readJson, sha256, stableStringify } from './io.mjs';
@@ -7,6 +8,7 @@ import { auditQualityPilot } from './quality-pilot.mjs';
 const model = loadCanonical(), validation = validateCanonical(model);
 const { version, baseline } = releaseContract();
 if (version === '0.1.1') auditQualityPilot(model);
+if (version === '0.1.2') auditPrimaryQuality(model);
 assert.equal(sha256(stableStringify(model)), baseline.dictionaryHash);
 assert.equal(validation.words, 6012); assert.equal(validation.uniqueRawSenses, 28540);
 assert.equal(validation.rawSenseOccurrences, 28562); assert.equal(validation.translations, 28562);

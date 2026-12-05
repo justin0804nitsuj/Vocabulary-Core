@@ -24,9 +24,9 @@
     "wordCount": 6012,
     "runtimeRawSenseCount": 28562,
     "verifiedRawSenseCount": 313,
-    "aiReviewedRawSenseCount": 361,
-    "reviewedSemanticCount": 672,
-    "reviewedTargetCount": 674,
+    "aiReviewedRawSenseCount": 366,
+    "reviewedSemanticCount": 677,
+    "reviewedTargetCount": 679,
     "verifiedCanonicalRecordCount": 0,
     "claimedVerifiedCanonicalRecordCount": 120,
     "runtimeResolvedDefinitionCount": 18068,
@@ -398,6 +398,11 @@
       "sourceArtifact": "canonical/provenance/files/zhTW-quality-pilot.json",
       "sha256": "006b6ca804d83bba1dd057910045bc73eb5890d4125b6394134a05d4d480a047",
       "localArtifact": "provenance/files/zhTW-quality-pilot.json"
+    },
+    {
+      "sourceArtifact": "canonical/provenance/files/primary-quality-20261205.json",
+      "sha256": "dc99b76dc8bc09073541197f62062649caf571218000c2d1ace6e7a7432c4220",
+      "localArtifact": "provenance/files/primary-quality-20261205.json"
     }
   ],
   "inputHashes": {
@@ -444,5 +449,21 @@
     "runtimeBaseSelectionStatus": "fallback",
     "rawAssignmentsAndOrderChanged": false,
     "note": "Base edits are audited here; the unchanged base-selection policy still emits fallback metadata. No human-verified claim or schema change."
+  },
+  "primaryQuality": {
+    "id": "primary-quality-20261205",
+    "version": "0.1.2",
+    "wordIds": [
+      "airplane/plane-20",
+      "front-334",
+      "active-1008",
+      "capital-1130",
+      "harbor-2386"
+    ],
+    "reviewArtifact": "canonical/provenance/files/primary-quality-20261205.json",
+    "reviewStatus": "ai_reviewed",
+    "humanApproved": false,
+    "secondaryChanges": 0,
+    "policyChanged": false
   }
 }

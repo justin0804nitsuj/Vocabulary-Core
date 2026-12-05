@@ -56,3 +56,7 @@ Canonical review evidence is canonical/provenance/files/zhTW-quality-pilot.json.
 The existing metrics universes remain intact: verifiedCanonicalRecordCount stays 0, human-verified raw targets stay 313; AI-reviewed counts advance only for the 14 exact reviewed targets. Base edits have AI audit evidence but the unchanged base-selection policy still emits fallback metadata.
 
 reports/zhTW-quality-pilot.json reports expected changes, zero unexpected changes, other-6009 parity and both exports. App repos are untouched. Current Knowledge King sync guards/profile are tied to 0.1.0/F1 semantics; a later authorized App integration must retire stale pilot overrides and rebaseline the intended quality changes. This Core release alone does not claim the existing Apps have synced.
+
+## 0.1.2 Primary quality review
+
+Five exact Primary sense reviews correct plane (mathematics), front (military), active (military operations), capital (uppercase letter), and harbor (keeping animals). See canonical/provenance/files/primary-quality-20261205.json. Reviews are AI-assisted, not human-verified. Base meanings, every Secondary, all IDs and raw ordering are unchanged. The reviewed release contract pins both export hashes and extends the previous G1 audit.

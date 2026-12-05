@@ -1,3 +1,4 @@
+import { auditPrimaryQuality } from './primary-quality.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -10,7 +11,8 @@ import { auditQualityPilot } from './quality-pilot.mjs';
 export function releaseSourceRevision() {
   const files = ['package.json', 'package-lock.json', 'reports/phase-c-baseline.json'];
   const version = readJson(path.join(CORE_ROOT, 'package.json')).version;
-  if (version === '0.1.1') files.push('reports/releases/0.1.1.json', 'reports/zhTW-quality-pilot-baseline.json');
+  if (['0.1.1', '0.1.2'].includes(version)) files.push('reports/releases/0.1.1.json', 'reports/zhTW-quality-pilot-baseline.json');
+  if (version === '0.1.2') files.push('reports/releases/0.1.2.json', 'reports/primary-quality-20261205-baseline.json');
   function walk(directory) {
     for (const entry of fs.readdirSync(path.join(CORE_ROOT, directory), { withFileTypes: true })) {
       const relative = directory + '/' + entry.name;
@@ -32,6 +34,7 @@ export function releaseSourceRevision() {
 export function buildRelease(options = {}) {
   const { version, baseline } = releaseContract();
   if (version === '0.1.1') auditQualityPilot(loadCanonical());
+  if (version === '0.1.2') auditPrimaryQuality(loadCanonical());
   const result = buildCore(options);
   assert.equal(result.manifest.dictionaryHash, baseline.dictionaryHash, 'STOP: dictionary hash differs from the approved release');
   assert.deepEqual(result.manifest.exports, baseline.exports, 'STOP: payload hash differs from the approved release');
@@ -40,7 +43,7 @@ export function buildRelease(options = {}) {
   result.manifest = { ...result.manifest, vocabularyVersion: version, canonicalSourceRevision,
     sourceRevision: releaseSourceRevision(),
     compatibilityMetadata: { frozenPayloadVocabularyVersion: '0.0.0-candidate.' + frozen.dictionaryHash.slice(0, 12),
-      policy: version === '0.1.0' ? 'Phase C payload metadata stays byte-identical; this manifest is the external release envelope.' : '0.1.1 is an explicit reviewed pilot delta from frozen 0.1.0; emitted payload hashes cover the new bytes. The release manifest is authoritative for vocabularyVersion.' } };
+      policy: version === '0.1.0' ? 'Phase C payload metadata stays byte-identical; this manifest is the external release envelope.' : 'The versioned contract pins the explicit reviewed delta from the frozen baseline; emitted payload hashes cover the new bytes. The release manifest is authoritative for vocabularyVersion.' } };
   writeJson(path.join(options.outDir || path.join(CORE_ROOT, 'dist'), 'manifest.json'), result.manifest);
   return result;
 }

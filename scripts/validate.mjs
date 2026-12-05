@@ -74,7 +74,7 @@ export function validateCanonical(model, root = CORE_ROOT) {
     const word = words.get(translation.wordId), sense = senses.get(translation.senseId);
     const support = proof.evidence.map((evidence) => {
       const artifact = artifacts.get(evidence.file); assert(artifact, 'Missing portable review artifact'); assert.equal(evidence.sha256, artifact.sha256);
-      if (evidence.file === 'canonical/provenance/files/zhTW-quality-pilot.json') {
+      if (evidence.file === 'canonical/provenance/files/zhTW-quality-pilot.json' || evidence.file === 'canonical/provenance/files/primary-quality-20261205.json') {
         const row = artifact.rows.find(item => item.kind === 'sense' && item.wordId === proof.wordId && item.senseId === proof.senseId && item.newValue === proof.meaningZhTW);
         assert(row, 'Missing exact pilot review row'); assert.equal(row.englishDefinition, sense.englishDefinition);
         assert.equal(row.partOfSpeech, sense.partOfSpeech); assert.equal(row.status, 'ai_reviewed');

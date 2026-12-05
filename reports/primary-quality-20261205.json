@@ -1,0 +1,182 @@
+{
+  "result": "PASS",
+  "expectedChanges": [
+    {
+      "assignment": "primary",
+      "englishDefinition": "(mathematics) an unbounded two-dimensional shape",
+      "humanApproved": false,
+      "kind": "sense",
+      "level": 1,
+      "meaningZhTW": "（數學）平面",
+      "newValue": "（數學）平面",
+      "order": 2,
+      "partOfSpeech": "n",
+      "previousStatus": "fallback",
+      "previousValue": "飛機",
+      "reason": "此 sense 的英文定義是無邊界的二維形狀，不能套用飛機的基礎義。",
+      "reviewDecision": "AI_REVIEWED",
+      "senseId": "plane%1:25:00::",
+      "status": "ai_reviewed",
+      "word": "airplane/plane",
+      "wordId": "airplane/plane-20"
+    },
+    {
+      "assignment": "primary",
+      "englishDefinition": "the line along which opposing armies face each other",
+      "humanApproved": false,
+      "kind": "sense",
+      "level": 1,
+      "meaningZhTW": "（軍事）前線",
+      "newValue": "（軍事）前線",
+      "order": 3,
+      "partOfSpeech": "n",
+      "previousStatus": "fallback",
+      "previousValue": "前面",
+      "reason": "此 sense 描述敵對軍隊相對的戰線，與一般前面不同。",
+      "reviewDecision": "AI_REVIEWED",
+      "senseId": "front%1:15:01::",
+      "status": "ai_reviewed",
+      "word": "front",
+      "wordId": "front-334"
+    },
+    {
+      "assignment": "primary",
+      "englishDefinition": "engaged in or ready for military or naval operations",
+      "humanApproved": false,
+      "kind": "sense",
+      "level": 2,
+      "meaningZhTW": "執行或準備執行軍事任務的",
+      "newValue": "執行或準備執行軍事任務的",
+      "order": 1,
+      "partOfSpeech": "s",
+      "previousStatus": "fallback",
+      "previousValue": "活躍的",
+      "reason": "依定義限定軍事／海軍作戰狀態，避免僅顯示一般活躍的。",
+      "reviewDecision": "AI_REVIEWED",
+      "senseId": "active%5:00:00:operational:00",
+      "status": "ai_reviewed",
+      "word": "active",
+      "wordId": "active-1008"
+    },
+    {
+      "assignment": "primary",
+      "englishDefinition": "one of the large alphabetic characters used as the first letter in writing or printing proper names and sometimes for emphasis",
+      "humanApproved": false,
+      "kind": "sense",
+      "level": 2,
+      "meaningZhTW": "大寫字母",
+      "newValue": "大寫字母",
+      "order": 2,
+      "partOfSpeech": "n",
+      "previousStatus": "fallback",
+      "previousValue": "首都",
+      "reason": "此 sense 指用於專有名詞開頭或強調的大寫字母，不能顯示首都。",
+      "reviewDecision": "AI_REVIEWED",
+      "senseId": "capital%1:10:00::",
+      "status": "ai_reviewed",
+      "word": "capital",
+      "wordId": "capital-1130"
+    },
+    {
+      "assignment": "primary",
+      "englishDefinition": "keep in one's possession; of animals",
+      "humanApproved": false,
+      "kind": "sense",
+      "level": 3,
+      "meaningZhTW": "飼養（動物）",
+      "newValue": "飼養（動物）",
+      "order": 4,
+      "partOfSpeech": "v",
+      "previousStatus": "fallback",
+      "previousValue": "港",
+      "reason": "此動詞 sense 明確限定持有／飼養動物，不能套用港口名詞。",
+      "reviewDecision": "AI_REVIEWED",
+      "senseId": "harbor%2:40:00::",
+      "status": "ai_reviewed",
+      "word": "harbor",
+      "wordId": "harbor-2386"
+    }
+  ],
+  "unexpectedChanges": 0,
+  "unaffectedWords": 6007,
+  "wordIds": 6012,
+  "relationships": 28562,
+  "rawSenseIdentity": "PASS",
+  "primarySecondaryOrdering": "PASS",
+  "secondaryChanges": 0,
+  "metricsBefore": {
+    "wordCount": 6012,
+    "runtimeRawSenseCount": 28562,
+    "verifiedRawSenseCount": 313,
+    "aiReviewedRawSenseCount": 361,
+    "reviewedSemanticCount": 672,
+    "reviewedTargetCount": 674,
+    "verifiedCanonicalRecordCount": 0,
+    "claimedVerifiedCanonicalRecordCount": 120,
+    "runtimeResolvedDefinitionCount": 18068,
+    "sourceOverrideCount": 1903,
+    "sourceAutoDifferentiatedCount": 1030,
+    "runtimeAuthoritativeAutoDifferentiatedCount": 0,
+    "pendingRawSenseCount": 10494,
+    "placeholderSourceCount": 574,
+    "placeholderRuntimeCount": 0
+  },
+  "metricsAfter": {
+    "wordCount": 6012,
+    "runtimeRawSenseCount": 28562,
+    "verifiedRawSenseCount": 313,
+    "aiReviewedRawSenseCount": 366,
+    "reviewedSemanticCount": 677,
+    "reviewedTargetCount": 679,
+    "verifiedCanonicalRecordCount": 0,
+    "claimedVerifiedCanonicalRecordCount": 120,
+    "runtimeResolvedDefinitionCount": 18068,
+    "sourceOverrideCount": 1903,
+    "sourceAutoDifferentiatedCount": 1030,
+    "runtimeAuthoritativeAutoDifferentiatedCount": 0,
+    "pendingRawSenseCount": 10494,
+    "placeholderSourceCount": 574,
+    "placeholderRuntimeCount": 0
+  },
+  "negativeProbes": [
+    {
+      "name": "non-pilot text",
+      "result": "PASS"
+    },
+    {
+      "name": "pilot status spoof",
+      "result": "PASS"
+    },
+    {
+      "name": "raw sense edit",
+      "result": "PASS"
+    },
+    {
+      "name": "primary order",
+      "result": "PASS"
+    },
+    {
+      "name": "unexpected pilot field",
+      "result": "PASS"
+    }
+  ],
+  "vocabularyVersion": "0.1.2",
+  "hashes": {
+    "dictionaryHash": "02ee97368f9abc482e32f07d808e225c35968ee67b1b1d4ecfb93f1531c48182",
+    "vocabAppPayloadHash": "b8cd6ac7153f246db695c48d51afd2120cce75fed56d4b62f772041c287acdec",
+    "knowledgeKingPayloadHash": "a10890ce8dfcfb3c66f7ee455c59554bb57a0d03c5a1a3d5828312c85c2dc392"
+  },
+  "deterministic": {
+    "dictionaryHash": "PASS",
+    "vocabappPayloadHash": "PASS",
+    "knowledgeKingPayloadHash": "PASS",
+    "bytesExceptManifest": "PASS",
+    "sourceRevision": "PASS",
+    "differentGeneratedAtTested": true,
+    "comparedExportFiles": 13
+  },
+  "exportsVerified": true,
+  "appsModified": false,
+  "READY_TO_SYNC_BOTH_APPS": false,
+  "readinessReason": "Core release exports pass; each App must sync the exact new SHA and reviewed payload through its own adapter."
+}

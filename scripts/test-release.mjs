@@ -1,3 +1,4 @@
+import { auditPrimaryQuality } from './primary-quality.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -21,8 +22,9 @@ function hashes(root) {
 const core = await runCoreTests();
 const { version } = releaseContract();
 let pilot = null;
-if (version === '0.1.1') {
-  const model = loadCanonical(); pilot = auditQualityPilot(model);
+const auditReview = version === '0.1.2' ? auditPrimaryQuality : auditQualityPilot;
+if (['0.1.1', '0.1.2'].includes(version)) {
+  const model = loadCanonical(); pilot = auditReview(model);
   const probes = [
     ['non-pilot text', m => { m.words.find(w=>w.wordId==='ability-2').baseMeaningZhTW='unexpected'; }],
     ['pilot status spoof', m => { m.translations.find(t=>t.wordId==='cookie-190').translationStatus='verified'; }],
@@ -30,7 +32,7 @@ if (version === '0.1.1') {
     ['primary order', m => { m.learnerPriority.find(p=>p.wordId==='queen-687').primarySenseIds.reverse(); }],
     ['unexpected pilot field', m => { m.words.find(w=>w.wordId==='typhoon-1937').extraField=true; }],
   ];
-  for (const [,mutate] of probes) { const candidate=JSON.parse(JSON.stringify(model)); mutate(candidate); assert.throws(()=>auditQualityPilot(candidate)); }
+  for (const [,mutate] of probes) { const candidate=JSON.parse(JSON.stringify(model)); mutate(candidate); assert.throws(()=>auditReview(candidate)); }
   pilot.negativeProbes = probes.map(([name])=>({name,result:'PASS'}));
 }
 const parent = path.join(CORE_ROOT, '.test-output'); fs.mkdirSync(parent, { recursive: true });
@@ -65,8 +67,8 @@ if (pilot) {
   pilot.vocabularyVersion=version; pilot.hashes=core.deterministic.hashes;
   pilot.deterministic=report.deterministic; pilot.exportsVerified=true;
   pilot.appsModified=false; pilot.READY_TO_SYNC_BOTH_APPS=false;
-  pilot.readinessReason='Core 0.1.1 exports pass. Current App pins remain 0.1.0; Knowledge King also hardcodes 0.1.0 and its F1 profile/legacy hashes, requiring a separately authorized App sync/rebaseline.';
-  writeJson(path.join(CORE_ROOT,'reports/zhTW-quality-pilot.json'),pilot);
+  pilot.readinessReason='Core release exports pass; each App must sync the exact new SHA and reviewed payload through its own adapter.';
+  writeJson(path.join(CORE_ROOT,version === '0.1.2' ? 'reports/primary-quality-20261205.json' : 'reports/zhTW-quality-pilot.json'),pilot);
 }
 writeJson(path.join(CORE_ROOT, 'reports/external-validation.json'), report);
 console.log(JSON.stringify(report, null, 2));
