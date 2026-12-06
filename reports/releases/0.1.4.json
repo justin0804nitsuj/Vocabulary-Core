@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "core-release-hashes-1",
+  "vocabularyVersion": "0.1.4",
+  "baselineDictionaryHash": "ed32ab43f43db695708150e28f4c1940107e132a2cbaf7de21628029521bf4d7",
+  "previousDictionaryHash": "48509240364f6470935b76f31d3d821dc9918470e2fb6e4f05bc61cd4cdc8bdc",
+  "dictionaryHash": "41be2b9bd21079ce05842f6b7b117544a4dc2f8599dd88f887ba2fc72ae15ebb",
+  "exports": {
+    "vocabapp": {
+      "schemaVersion": "vocabapp-candidate-2",
+      "payloadHash": "01afca5a15528eda49c7aaeceb6c521d27a8f338a1ad932ca36e75d8bdb4a23e"
+    },
+    "knowledge-king": {
+      "schemaVersion": "knowledge-king-provisional-1",
+      "payloadHash": "ef5aaf6ee18218b3ee574ab6251bdf368f0d579a9019aed16c0168c187dc94a9",
+      "compatibilityVerified": false
+    }
+  },
+  "reviewArtifact": "canonical/provenance/files/dumpling-quality-20261206.json",
+  "reviewStatus": "ai_reviewed",
+  "humanApproved": false
+}

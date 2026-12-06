@@ -6,11 +6,11 @@
       "englishDefinition": "small balls or strips of boiled or steamed dough",
       "humanApproved": false,
       "kind": "sense",
-      "newValue": "餃子；麵糰團子",
+      "newValue": "水餃；麵糰團子",
       "order": 0,
       "partOfSpeech": "n",
       "previousValue": "面團布丁",
-      "reason": "修正一般食物義為餃子及麵糰團子，避免誤導成布丁。",
+      "reason": "依使用者指出的台灣主要用語，以水餃作為優先譯義；保留英文廣義的麵糰團子，與水果甜點義區分。",
       "reference": "https://dictionary.cambridge.org/dictionary/english-chinese-traditional/dumpling",
       "reviewDecision": "AI_REVIEWED",
       "senseId": "dumpling%1:13:01::",
@@ -63,11 +63,11 @@
       "result": "PASS"
     }
   ],
-  "vocabularyVersion": "0.1.3",
+  "vocabularyVersion": "0.1.4",
   "hashes": {
-    "dictionaryHash": "48509240364f6470935b76f31d3d821dc9918470e2fb6e4f05bc61cd4cdc8bdc",
-    "vocabAppPayloadHash": "0442e6d992ac40df07801c944531dfa8713f04d85a4316367709fefa4d9bc32e",
-    "knowledgeKingPayloadHash": "ce2ce286e62220ea199314a3da5b2d5b2a32a94495de51189a87fa2f4c91e91a"
+    "dictionaryHash": "41be2b9bd21079ce05842f6b7b117544a4dc2f8599dd88f887ba2fc72ae15ebb",
+    "vocabAppPayloadHash": "01afca5a15528eda49c7aaeceb6c521d27a8f338a1ad932ca36e75d8bdb4a23e",
+    "knowledgeKingPayloadHash": "ef5aaf6ee18218b3ee574ab6251bdf368f0d579a9019aed16c0168c187dc94a9"
   },
   "deterministic": {
     "dictionaryHash": "PASS",

@@ -51,9 +51,9 @@
     "exportBytesExceptManifest": "PASS",
     "generatedAtDeliberatelyDifferent": true,
     "hashes": {
-      "dictionaryHash": "48509240364f6470935b76f31d3d821dc9918470e2fb6e4f05bc61cd4cdc8bdc",
-      "vocabAppPayloadHash": "0442e6d992ac40df07801c944531dfa8713f04d85a4316367709fefa4d9bc32e",
-      "knowledgeKingPayloadHash": "ce2ce286e62220ea199314a3da5b2d5b2a32a94495de51189a87fa2f4c91e91a"
+      "dictionaryHash": "41be2b9bd21079ce05842f6b7b117544a4dc2f8599dd88f887ba2fc72ae15ebb",
+      "vocabAppPayloadHash": "01afca5a15528eda49c7aaeceb6c521d27a8f338a1ad932ca36e75d8bdb4a23e",
+      "knowledgeKingPayloadHash": "ef5aaf6ee18218b3ee574ab6251bdf368f0d579a9019aed16c0168c187dc94a9"
     },
     "comparedExportFileCount": 13,
     "compiledWordParity": 6012,

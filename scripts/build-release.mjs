@@ -12,9 +12,10 @@ import { auditQualityPilot } from './quality-pilot.mjs';
 export function releaseSourceRevision() {
   const files = ['package.json', 'package-lock.json', 'reports/phase-c-baseline.json'];
   const version = readJson(path.join(CORE_ROOT, 'package.json')).version;
-  if (['0.1.1', '0.1.2', '0.1.3'].includes(version)) files.push('reports/releases/0.1.1.json', 'reports/zhTW-quality-pilot-baseline.json');
-  if (version === '0.1.3') files.push('reports/releases/0.1.3.json', 'reports/dumpling-quality-20261206-baseline.json');
-  if (['0.1.2', '0.1.3'].includes(version)) files.push('reports/releases/0.1.2.json', 'reports/primary-quality-20261205-baseline.json');
+  if (['0.1.1', '0.1.2', '0.1.3', '0.1.4'].includes(version)) files.push('reports/releases/0.1.1.json', 'reports/zhTW-quality-pilot-baseline.json');
+  if (['0.1.3', '0.1.4'].includes(version)) files.push('reports/releases/0.1.3.json', 'reports/dumpling-quality-20261206-baseline.json');
+  if (['0.1.2', '0.1.3', '0.1.4'].includes(version)) files.push('reports/releases/0.1.2.json', 'reports/primary-quality-20261205-baseline.json');
+  if (version === '0.1.4') files.push('reports/releases/0.1.4.json');
   function walk(directory) {
     for (const entry of fs.readdirSync(path.join(CORE_ROOT, directory), { withFileTypes: true })) {
       const relative = directory + '/' + entry.name;
@@ -36,7 +37,7 @@ export function releaseSourceRevision() {
 export function buildRelease(options = {}) {
   const { version, baseline } = releaseContract();
   if (version === '0.1.1') auditQualityPilot(loadCanonical());
-  if (version === '0.1.3') auditDumplingQuality(loadCanonical());
+  if (['0.1.3', '0.1.4'].includes(version)) auditDumplingQuality(loadCanonical());
   if (version === '0.1.2') auditPrimaryQuality(loadCanonical());
   const result = buildCore(options);
   assert.equal(result.manifest.dictionaryHash, baseline.dictionaryHash, 'STOP: dictionary hash differs from the approved release');

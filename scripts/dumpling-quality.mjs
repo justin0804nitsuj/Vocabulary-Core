@@ -15,7 +15,7 @@ export function applyDumplingQuality(original, rows, root=CORE_ROOT) {
   assert.deepEqual(rows,readJson(path.join(root,ARTIFACT)));
   const model=clone(original), word=model.words.find(row=>row.wordId==='dumpling-2272');
   const evidence=[{file:ARTIFACT,sha256:sha256(Buffer.from('[\n'+rows.map(row=>'  '+stableStringify(row)).join(',\n')+'\n]\n')),decision:'AI_REVIEWED'}];
-  word.baseMeaningZhTW='餃子；麵糰團子';
+  word.baseMeaningZhTW='水餃';
   for(const row of rows) {
     const translation=model.translations.find(t=>key(t)===key(row));
     const sense=model.senses.find(s=>s.senseId===row.senseId);
@@ -35,7 +35,7 @@ export function applyDumplingQuality(original, rows, root=CORE_ROOT) {
   model.metadata.metricsContract.reviewedTargetCount=reviewed.length;
   model.metadata.metricsContract.reviewedSemanticCount=new Set(reviewed.map(t=>t.senseId)).size;
   model.metadata.reviewArtifacts.push({sourceArtifact:ARTIFACT,sha256:evidence[0].sha256,localArtifact:'provenance/files/dumpling-quality-20261206.json'});
-  model.metadata.dumplingQuality={version:'0.1.3',reviewArtifact:ARTIFACT,reviewStatus:'ai_reviewed',humanApproved:false};
+  model.metadata.dumplingQuality={version:'0.1.4',reviewArtifact:ARTIFACT,reviewStatus:'ai_reviewed',humanApproved:false};
   return model;
 }
 export function auditDumplingQuality(model,root=CORE_ROOT) {
