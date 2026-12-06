@@ -24,9 +24,9 @@
     "wordCount": 6012,
     "runtimeRawSenseCount": 28562,
     "verifiedRawSenseCount": 313,
-    "aiReviewedRawSenseCount": 366,
-    "reviewedSemanticCount": 677,
-    "reviewedTargetCount": 679,
+    "aiReviewedRawSenseCount": 368,
+    "reviewedSemanticCount": 679,
+    "reviewedTargetCount": 681,
     "verifiedCanonicalRecordCount": 0,
     "claimedVerifiedCanonicalRecordCount": 120,
     "runtimeResolvedDefinitionCount": 18068,
@@ -403,6 +403,11 @@
       "sourceArtifact": "canonical/provenance/files/primary-quality-20261205.json",
       "sha256": "dc99b76dc8bc09073541197f62062649caf571218000c2d1ace6e7a7432c4220",
       "localArtifact": "provenance/files/primary-quality-20261205.json"
+    },
+    {
+      "sourceArtifact": "canonical/provenance/files/dumpling-quality-20261206.json",
+      "sha256": "7885ecb1b55cf25d5280678575b3e65c6eebaf4dfe6c500bdc1b2803eda7939f",
+      "localArtifact": "provenance/files/dumpling-quality-20261206.json"
     }
   ],
   "inputHashes": {
@@ -465,5 +470,11 @@
     "humanApproved": false,
     "secondaryChanges": 0,
     "policyChanged": false
+  },
+  "dumplingQuality": {
+    "version": "0.1.3",
+    "reviewArtifact": "canonical/provenance/files/dumpling-quality-20261206.json",
+    "reviewStatus": "ai_reviewed",
+    "humanApproved": false
   }
 }

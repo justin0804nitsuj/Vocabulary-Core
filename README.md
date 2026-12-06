@@ -60,3 +60,8 @@ reports/zhTW-quality-pilot.json reports expected changes, zero unexpected change
 ## 0.1.2 Primary quality review
 
 Five exact Primary sense reviews correct plane (mathematics), front (military), active (military operations), capital (uppercase letter), and harbor (keeping animals). See canonical/provenance/files/primary-quality-20261205.json. Reviews are AI-assisted, not human-verified. Base meanings, every Secondary, all IDs and raw ordering are unchanged. The reviewed release contract pins both export hashes and extends the previous G1 audit.
+
+## 0.1.3 dumpling correction (2026-12-06)
+
+The shared base meaning is 餃子；麵糰團子. The two existing senses now have separate AI-reviewed translations; the fruit-filled pastry sense is 水果餡麵皮甜點（如蘋果餃）. All IDs and the other 6011 words are unchanged. See the scoped canonical review and release contract. Both consumers sync the exact source SHA through their existing exporters.
+

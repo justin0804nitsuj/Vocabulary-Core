@@ -1,0 +1,85 @@
+{
+  "result": "PASS",
+  "expectedChanges": [
+    {
+      "assignment": "primary",
+      "englishDefinition": "small balls or strips of boiled or steamed dough",
+      "humanApproved": false,
+      "kind": "sense",
+      "newValue": "餃子；麵糰團子",
+      "order": 0,
+      "partOfSpeech": "n",
+      "previousValue": "面團布丁",
+      "reason": "修正一般食物義為餃子及麵糰團子，避免誤導成布丁。",
+      "reference": "https://dictionary.cambridge.org/dictionary/english-chinese-traditional/dumpling",
+      "reviewDecision": "AI_REVIEWED",
+      "senseId": "dumpling%1:13:01::",
+      "status": "ai_reviewed",
+      "word": "dumpling",
+      "wordId": "dumpling-2272"
+    },
+    {
+      "assignment": "primary",
+      "englishDefinition": "dessert made by baking fruit wrapped in pastry",
+      "humanApproved": false,
+      "kind": "sense",
+      "newValue": "水果餡麵皮甜點（如蘋果餃）",
+      "order": 1,
+      "partOfSpeech": "n",
+      "previousValue": "面團布丁",
+      "reason": "區分以麵皮包裹果物烘烤的甜點義，不能與一般餃子義合併。",
+      "reference": "https://dictionary.cambridge.org/dictionary/english-chinese-traditional/dumpling",
+      "reviewDecision": "AI_REVIEWED",
+      "senseId": "dumpling%1:13:02::",
+      "status": "ai_reviewed",
+      "word": "dumpling",
+      "wordId": "dumpling-2272"
+    }
+  ],
+  "unexpectedChanges": 0,
+  "unaffectedWords": 6011,
+  "wordIds": 6012,
+  "reviewStatus": "ai_reviewed",
+  "humanApproved": false,
+  "negativeProbes": [
+    {
+      "name": "non-pilot text",
+      "result": "PASS"
+    },
+    {
+      "name": "pilot status spoof",
+      "result": "PASS"
+    },
+    {
+      "name": "raw sense edit",
+      "result": "PASS"
+    },
+    {
+      "name": "primary order",
+      "result": "PASS"
+    },
+    {
+      "name": "unexpected pilot field",
+      "result": "PASS"
+    }
+  ],
+  "vocabularyVersion": "0.1.3",
+  "hashes": {
+    "dictionaryHash": "48509240364f6470935b76f31d3d821dc9918470e2fb6e4f05bc61cd4cdc8bdc",
+    "vocabAppPayloadHash": "0442e6d992ac40df07801c944531dfa8713f04d85a4316367709fefa4d9bc32e",
+    "knowledgeKingPayloadHash": "ce2ce286e62220ea199314a3da5b2d5b2a32a94495de51189a87fa2f4c91e91a"
+  },
+  "deterministic": {
+    "dictionaryHash": "PASS",
+    "vocabappPayloadHash": "PASS",
+    "knowledgeKingPayloadHash": "PASS",
+    "bytesExceptManifest": "PASS",
+    "sourceRevision": "PASS",
+    "differentGeneratedAtTested": true,
+    "comparedExportFiles": 13
+  },
+  "exportsVerified": true,
+  "appsModified": false,
+  "READY_TO_SYNC_BOTH_APPS": false,
+  "readinessReason": "Core release exports pass; each App must sync the exact new SHA and reviewed payload through its own adapter."
+}

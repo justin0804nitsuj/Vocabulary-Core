@@ -1,3 +1,4 @@
+import { auditDumplingQuality } from './dumpling-quality.mjs';
 import { auditPrimaryQuality } from './primary-quality.mjs';
 import assert from 'node:assert/strict';
 import path from 'node:path';
@@ -8,6 +9,7 @@ import { auditQualityPilot } from './quality-pilot.mjs';
 const model = loadCanonical(), validation = validateCanonical(model);
 const { version, baseline } = releaseContract();
 if (version === '0.1.1') auditQualityPilot(model);
+if (version === '0.1.3') auditDumplingQuality(model);
 if (version === '0.1.2') auditPrimaryQuality(model);
 assert.equal(sha256(stableStringify(model)), baseline.dictionaryHash);
 assert.equal(validation.words, 6012); assert.equal(validation.uniqueRawSenses, 28540);
